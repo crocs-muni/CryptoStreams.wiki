@@ -19,7 +19,7 @@ Specific groups of functions are dedicated to cryptographical contests eStream, 
 
 ### Direct access to generated data
 
-[If you do not want to generate the data yourself, you can  download already generated data from here.](https://owncloud.cesnet.cz/index.php/s/oHnFUgVRlckEYNg).
+[If you do not want to generate the data yourself, you can  download already generated data from here.](https://drive.google.com/drive/folders/0B5Z1zst5NzwXQmFKaXgxREJWNk0?usp=sharing).
 
 Used settings was:
 
