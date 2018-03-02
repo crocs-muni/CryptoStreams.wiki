@@ -12,10 +12,10 @@ TODO: write documentation about generation.
 
 Specific groups of functions are dedicated to cryptographical contests eStream, SHA3 and CAESAR. Similar set of function is implemented in block ciphers stream. These streams are described in dedicated pages.
 
-* [Block ciphers](https://github.com/crocs-muni/eacirc/wiki/Block-ciphers) with config keyword `block`
-* [eStream](https://github.com/crocs-muni/eacirc/wiki/eStream) with config keyword `estream`
-* [SHA-3](https://github.com/crocs-muni/eacirc/wiki/SHA3) with config keyword `sha3`
-* [CAESAR](https://github.com/crocs-muni/eacirc/wiki/CAESAR) will be supported soon
+* [Block ciphers](Block-ciphers) with config keyword `block`
+* [eStream](eStream) with config keyword `estream`
+* [SHA-3](SHA3) with config keyword `sha3`
+* [CAESAR](CAESAR) will be supported soon
 
 ### Direct access to generated data
 
