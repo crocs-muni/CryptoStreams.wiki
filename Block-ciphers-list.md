@@ -1,0 +1,8 @@
+Cipher name (used in `algorithm`) | State | NumRounds | Block-size Bytes | Key-size Bytes | Note | Licence | Code source
+----|----|----|----|----|----|----|----
+`AES` | working | 10 | 16 | 16 |  | no | [implementation](https://github.com/kokke/tiny-AES128-C)
+`BLOWFISH` | working | 16 | 8 | 4-56 |  | no | [implementation](https://github.com/B-Con/crypto-algorithms), [test vectors](https://www.schneier.com/code/vectors.txt)
+`SINGLE-DES` | working | 16 | 64 | 64 | old DES, the last 8 bits of key are discarded | no | [implementation](https://github.com/B-Con/crypto-algorithms), [test vectors](http://doc.ntp.org/3-5.93e/authcert.html)
+`TRIPLE-DES` | working | 16 | 64 | 192 | the last 8 bits of each subkey are discarded | no | [implementation](https://github.com/B-Con/crypto-algorithms), [test vectors](https://github.com/ircmaxell/PHP-PasswordLib/blob/master/test/Data/Vectors/triple-des-3-key-192-64.unverified.test-vectors)
+`RC4` | working | not round-reduced | does not operate on blocks | 5–256 | _It is not block cipher, but it is well-known, therefore it is here. Can be weakened by selection of weak positions._ | no | [implementation](https://github.com/B-Con/crypto-algorithms), [test vectors](https://boringssl.googlesource.com/boringssl/+/2490/crypto/cipher/test/cipher_test.txt)
+`TEA` | working | 32 | 8 | 16 |  | no | [implementation](https://en.wikipedia.org/wiki/Tiny_Encryption_Algorithm), [test vectors](https://answers.launchpad.net/pycrypto/+question/39595)
