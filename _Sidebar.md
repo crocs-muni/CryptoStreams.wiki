@@ -24,10 +24,9 @@
 [SHA-3](SHA3)  
 [CAESAR](CAESAR)  
 
-[**EACirc tool**](https://github.com/crocs-muni/eacirc)  
-
 --
 
+[**EACirc tool**](https://github.com/crocs-muni/eacirc)  
 [Automation tools](https://github.com/crocs-muni/eacirc-utils)  
 [TODO Heatmaps](Heatmaps)  
 [Related work](http://crcs.cz/wiki/doku.php?id=public:research:main#crypto_primitives_eacirc)
