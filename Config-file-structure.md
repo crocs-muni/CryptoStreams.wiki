@@ -35,4 +35,4 @@ Stream-specific settings are added separate subtrees linked to the root element.
   seed value can be `null` for random seed computations (common settings, if you do not need experiment reproduction)  
 * `significance-level` critical value alpha for KS test in the end of computation  
 * `tv-size` number of test vectors in a test set (per set)  
-* `stream-a`  
+* `stream` contains description of the stream, for more details, continue to [streams documentation](Streams)  
