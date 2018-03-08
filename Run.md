@@ -1,4 +1,4 @@
-To run EACirc-streams, place the configuration file in the same directory as the linked binary and run the binary. Default name of the configuration file is `config.json`. For available command line arguments, see below. 
+To run EACirc-streams, place the configuration file in the same directory as the linked binary and run the binary. Default name of the configuration file is `generator.json`. For available command line arguments, see below. 
 
 ## Command-line arguments
 Supported command line parameters for EACirc.
@@ -7,4 +7,4 @@ Supported command line parameters for EACirc.
 * **-v, --version**  
   Print EACirc version.
 * **-c=\<filename>, --config=\<filename>**  
-  Load configuration from file with \<filename> instead of default config filename (_config.json_).
+  Load configuration from file with \<filename> instead of default config filename (_generator.json_).
