@@ -1,7 +1,7 @@
 An exemplary configuration for eSTREAM stream in EACirc:
 
 ```JSON
-"stream-a" : {
+"stream" : {
     "type" : "estream",
     "generator" : "pcg32",
     "init-frequency" : "only-once",
