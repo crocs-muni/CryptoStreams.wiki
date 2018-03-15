@@ -1,3 +1,5 @@
+_Note that CAESAR project implementation is not working up to date. We will try to ix it as soon as possible._
+
 This project analyses the security of authenticated encryption candidates from the CAESAR competition (Competition for Authenticated Encryption: Security, Applicability, and Robustness). For more information on CAESAR candidates and competition background, see the [official CAESAR competition webpage](http://competitions.cr.yp.to/caesar.html).
 
 An authenticated cipher is a function with five byte-string inputs and one byte-string output. The five inputs are a variable-length plaintext, variable-length associated data, a fixed-length secret message number, a fixed-length public message number, and a fixed-length key. The output is a variable-length ciphertext.
