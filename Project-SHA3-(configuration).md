@@ -1,7 +1,7 @@
 An exemplary configuration for SHA-3 stream in EACirc:
 
 ```JSON
-"stream-a" : {
+"stream" : {
     "type" : "sha3",
     "source" : {
         "type" : "counter"
