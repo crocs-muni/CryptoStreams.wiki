@@ -2,7 +2,7 @@ Table containing some useful information about the SHA-3 candidate functions alo
 
 ### Finalists
 
-Hash function | State | OutLengths | NumRounds | Note | Webpage
+Hash function | State | Hash size (bytes) | NumRounds | Note | Webpage
 ----|----|----|----|----|----
 `BLAKE` | ok | 224, 256, 384, 512 | 0-x (l<384 ? 14 : 16) | numRounds not limited | [webpage](http://131002.net/blake/)
 `Grostl` | ok | 1-512, divisible by 8 | l<=256 ? 0-10 (10) : 2-x (14) | in higher variant rounds are executed in pairs | [webpage](http://www.groestl.info/)
@@ -10,9 +10,10 @@ Hash function | State | OutLengths | NumRounds | Note | Webpage
 `Keccak` | ok | 224, 256, 384, 512 | 0-24 | may support arbitrary output length, set hashbitlength 0 | [webpage](http://keccak.noekeon.org/)
 `Skein` | ok | 1-512 | 0-72 (80 for 1024 b) | | [webpage](http://www.skein-hash.info/)
 
+
 ### Functions verified by test vectors
 
-Hash function | State | OutLengths | NumRounds | Note | Webpage
+Hash function | State | Hash size (bytes) | NumRounds | Note | Webpage
 ----|----|----|----|----|----
 `Abacus` | ok | 1-x (?) | 1-280 (135) | numRounds only changes dataLength in final() operation | -
 `ARIRANG` | ok | 224, 256, 384, 512 | 0-4 (4) | | [webpage](http://cist.korea.ac.kr/~arirang)
@@ -33,7 +34,7 @@ Hash function | State | OutLengths | NumRounds | Note | Webpage
 
 ### Others (we provide no warranty for these functions)
 
-Hash function | State | OutLengths | NumRounds | Note | Webpage
+Hash function | State | Hash size (bytes) | NumRounds | Note | Webpage
 ----|----|----|----|----|----
 `Blender` | ok | any divsible by 16 | 0-x (32) | round limiting probably does nothing | -
 `BMW` | ok | 224, 256, 384, 512 | 0-16 (16) | name: Blue Midnight Wish | [webpage](http://www.q2s.ntnu.no/sha3_nist_competition/start)
@@ -66,6 +67,19 @@ Hash function | State | OutLengths | NumRounds | Note | Webpage
 `WaMM` | ok | 192-2048 (divisible by 32) | 0-x (2) | complicated round handling, may not support arbitraty number of rounds | -
 `Waterfall` | ok | 1-512 (divisible by 32) | 0-x (4+16) | steps done by macros, complicated, number of rounds apply to operation in Final with fixed input (may or may not be interesting) | -
 `Tangle2` | ok | ?224, 256, 384, 512, 768, 1024? | ?0-x (72, 80, 96, 112, 128, 144)? | ?default number of rounds depends on hahsLength? | -
+
+
+### Other well known hash functions
+
+Hash function | State | Hash size (bytes) | NumRounds | Note | Webpage
+----|----|----|----|----|----
+Gost | ok | 32 | 0-32 |  | 
+MD5 | ok | 16 | 0-64 |  | 
+RIPMD160 | ok | 20 | 80 |  | 
+SHA1 | ok | 20 | 80 |  | 
+SHA256 | ok | 32 | 64 |  | 
+Tiger | ok | 24 | 23 |  | 
+Whirlpool | ok | 64 | 10 |  | 
 
 
 **Hash function**  
