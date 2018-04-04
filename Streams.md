@@ -20,7 +20,11 @@ Specific streams are dedicated to cryptographical contests eStream, SHA3 and CAE
 * `true-stream` and `false-stream`: generate vectors of ones, zeros respectively
 * `mt19937-stream` and `pcg32-stream`: use PRNG Mersenne Twister MT19937-64, PCG generation (faster and more statisticaly random, preferred)
 * `single-value-stream`: passes repeatedly same value. Initialized by internal stream. Useful for repeating passing single value of other random streams.
-* `counter`: generates incresing numbers. The first generated number vector is 1 (zero is omitted)
+* `counter`: generates increasing numbers. The first generated number vector is 1 (zero is omitted)
+* `hw-counter`: generates all vectors with given hamming weight.
+  * `hw` (unsigned) sets-up target hamming weight.
+  * `increase_hw` (Boolean) allows increase after generating all possible vectors (the number of vectors of length `l` with hamming weight at most `h` is (`l` over `h`).
+  * `randomize_overflow` (Boolean) generates new base random vector (from which is counted the target hamming weight) after generating all possible combinations.
 * `sac` (Strict avalanche criterion): generates 2 times bigger vector than is the block size, first part is random (source is PCG32), second part is copy of the first part with exactly one bit flipped. The position of the flipped bit is random.
 * `sac-fixed-position`: similar to SAC, but the position of bit flip is given by argument `position` (requires number).
 * `sac-2d-all-positions`: the first vector is random and then follows `(size * 8) - 1` copies of the original vector, with one bit flip per copy.
