@@ -9,6 +9,7 @@ Cipher | State | NumRounds | Note | Licence | Webpage
 `HC-128` | ok | no (note 1) | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/hcpf.html)
 `Rabbit` | ok | 0-4 (4) (note 2) | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/rabbitpf.html)
 `Salsa20` | ok | 0-20 (20) (note 3) | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/salsa20pf.html)
+`Chacha` | ok | 0-20 (20) | Successor of Salsa20, not directly eStream candidate | Free for any use | 
 `SOSEMANUK` | ok | 0-25 (25) (note 4) | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/sosemanukpf.html)
 
 * (note 1) HC-128 implementations remained unchanged. The `step` of HC is specific for given memory address. Note that HC has block size 512 bits (16 * 32 bits).
