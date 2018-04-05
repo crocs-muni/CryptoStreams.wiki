@@ -21,8 +21,8 @@ Hash function | State | Hash size (bytes) | NumRounds | Note | Webpage
 `Cheetah` | ok | 28, 32, 48, 64 | l<=32 ? 0-15 (16) : 0-11 (12) | one final round is always added | [webpage](http://www.cryptolux.org/Cheetah)
 `CubeHash` | ok | 8-512, divisible by 8 | 0-x (8) | | [webpage](http://cubehash.cr.yp.to/)
 `DCH` | ok | 28, 32, 48, 64 | 0-x (4) |  | -
-`DynamicSHA` | ok | 28, 32, 48, 64 | 0-16 (16) | | -
-`DynamicSHA2` | ok | 28, 32, 48, 64 | 1-17 (17) | | -
+`DynamicSHA` | ok (1) | 28, 32, 48, 64 | 0-16 (16) | | -
+`DynamicSHA2` | ok (1) | 28, 32, 48, 64 | 1-17 (17) | | -
 `ECHO` | ok | 1-x | 1-x l<=32 ? (8) : (10) |  | [webpage](http://crypto.rd.francetelecom.com/echo/)
 `Hamsi` | ok | 28, 32, 48, 64 | 0-x (l<=32 3 : 6) | final has extra 6/12 rounds, when limitted rounds then extra numRounds | [webpage](http://homes.esat.kuleuven.be/~okucuk/hamsi/index.html)
 `Lesamnta` | ok | 28, 32, 48, 64 | 0-32 (32) |  | [webpage](http://www.hitachi.com/rd/yrl/crypto/lesamnta/)
@@ -30,7 +30,10 @@ Hash function | State | Hash size (bytes) | NumRounds | Note | Webpage
 `MD6` | ok | 1-64 | 0-104 (104) | if number of rounds is >104, then 40+(hashLength/4) rounds are used | [webpage](http://groups.csail.mit.edu/cis/md6/)
 `SIMD` | ok | 1-64 | 0-4 (4) | | [webpage](http://www.di.ens.fr/~leurent/simd.html)
 `Tangle` | ok | 28, 32, 48, 64, 96, 128 | 0-x (72, 80, 96, 112, 128, 144) | default number of rounds depends on hahsLength | -
-`Twister` | ok | 4-64 (divisible by 4) | l<=32 ? 0-9 (9) : 0-10 (10) | | -
+`Twister` | ok (2) | 4-64 (divisible by 4) | l<=32 ? 0-9 (9) : 0-10 (10) | | -
+
+ * (1) DynamicSHA and DynamicSHA2 implementations have memory defects, but without any effect on test vectors. `Invalid write of size 1 DSHA_sha3.cpp:156` and `Invalid write of size 1 DSHA2_sha3.cpp:156`
+ * (2) Twister implementation has memory defects, but without any effect on test vectors. `Invalid write of size 8 Twister_sha3.cpp:799`
 
 ### Others (we provide no warranty for these functions)
 
