@@ -1,10 +1,10 @@
 # Testing 
 
-Our testsuite uses [googletest](https://github.com/google/googletest.git) library for testing. Crypto functions are tested with test vectors. For each function type (hash functions, block ciphers etc.) we have a special class called *_test_case which extends test_case and takes care of everything. From reading test vectors to preparing tested streams and underlying functions to test. The only thing which test case needs to know is a name of the function (which needs to agree with the name of the function in particular stream factory) and a number of rounds to test. 
+Our testsuite uses [googletest](https://github.com/google/googletest.git) library for testing. Crypto-functions are tested with test vectors. For each function type (hash functions, block ciphers etc.) we have a special class called `*_test_case` which extends `test_case`. From reading test vectors to preparing tested streams and underlying functions to test. Test case is constructed by a name of the function (which needs to agree with the name of the function in particular stream factory), and a number of function's rounds.
 
 ## Testing procedure 
 
-Currently, we test hash functions, block ciphers and stream ciphers. General procedure is following with little differences for specific function types. The place where is testing process defined is operator() function, here is example how it is called for Abacus hash function: 
+Currently, we test hash functions, block ciphers and stream ciphers. General procedure is following with little differences for specific function types. The place where is testing process defined is `operator()` function, here is example how it is called for Abacus hash function: 
 
 ```cpp 
 testsuite::sha3_test_case("Abacus", 135)(); 
@@ -15,19 +15,19 @@ What happens next is reading test vector from testsuite/test-resources/sha3/Abac
 "Abacus" is name of function - argument of constructor 
 "135" is number of rounds - argument of constructor 
 ```` 
-and for each test vector, we test at least   two different scenarios: 
+and for each test vector, we test at least two different scenarios: 
 
 - **Implementation of raw hash function with read data** 
-	- function test() which each *test_case implements itself as it calls tested function type specific factory 
+	- function `test()` which each *test_case implements itself as it calls tested function type specific factory.
 - **Our structure built on a raw hash function which takes care of reading json configuration and returning wished data**
-	- function test(std::unique_ptr<stream>& s) which is present in abstract parent class test_case. It is same for each function type as our stream structure unifies interface for each of them
-	- stream s is created in function prepare_stream() 
+	- function `test(std::unique_ptr<stream>& s)` which is present in abstract parent class `test_case`. It is same for each function type as our stream structure unifies interface for each of them.
+	- stream s is created in function `prepare_stream()`.
 
 ### Testing of hash functions 
 
-Test vectors are loaded from *testsuite/test-resources/{sha3|other_hash}* and two test cases are tested: 
-1. Underlying raw hash function for the match with test vectors 
-2. Stream structure for the match with test vectors 
+Test vectors are loaded from `testsuite/test-resources/{sha3|other_hash}` and two test cases are tested: 
+1. Underlying raw hash function for the match with test vectors.
+2. Stream structure for the match with test vectors.
 
 Test vectors structure: 
 ```` 
@@ -48,10 +48,10 @@ Example:
 
 ### Testing of block ciphers 
 
-Test vectors are loaded from *testsuite/test-resources/block* and three test cases are tested: 
-1. Underlying raw hash function for the match with test vector 
-2.  Stream structure for the match with test vectors 
-3.  Plaintext is encrypted with stream structure and ciphertext decrypted by raw function plaintext equality is checked 
+Test vectors are loaded from `testsuite/test-resources/block` and three test cases are tested: 
+1. Underlying raw hash function for the match with test vector.
+2.  Stream structure for the match with test vectors.
+3.  Plaintext is encrypted with stream structure and ciphertext decrypted by raw function plaintext equality is checked.
 
 Test vectors structure:
 ```` 
@@ -80,10 +80,10 @@ a9a1631bf4996954ebc093957b234589
 
 ### Testing of stream ciphers
 
-Test vectors are loaded from *testsuite/test-resources/estream* and three test cases are tested: 
-1. Underlying raw hash function for the match with test vector
-2. Stream structure for the match with test vectors
-3. Plaintext is encrypted with stream structure and ciphertext decrypted by raw function plaintext equality is checked
+Test vectors are loaded from `testsuite/test-resources/estream` and three test cases are tested: 
+1. Underlying raw hash function for the match with test vector.
+2. Stream structure for the match with test vectors.
+3. Plaintext is encrypted with stream structure and ciphertext decrypted by raw function plaintext equality is checked.
 
 Test vectors structure: 
 ```` 
@@ -116,10 +116,10 @@ e1047ba9476bf8ff312c01b4345a7d8ca5792b0ad467313f1dc412b5fdce32410dea8b68bd774c36
 ```` 
 
 ## Adding new tests 
-Adding new tests with existing test_case should be very easy. Here are steps for adding tests for AES function: 
-1. Find out what is the name in block_factory used for AES function. So you will open [block_factory](https://github.com/crocs-muni/CryptoStreams/blob/ph4/streams/block/block_factory.cpp) and you can see the name used is "AES". 
-2.  Now you need to put your test vectors to file *testsuite/test-resources/block/AES/text-vectors-XX.txt* where *XX* stands for a number of rounds you have test vectors for.
-3.  Now you are all set to run tests with adding: 
+Adding new tests with existing `test_case` should be very easy. Here are steps for adding tests for AES function: 
+1. Find out AES function string identifier. Open [block_factory](https://github.com/crocs-muni/CryptoStreams/blob/master/streams/block/block_factory.cpp) and you can see the name used is `"AES"`. 
+2. Safe the test vectors to file `testsuite/test-resources/block/AES/text-vectors-X.txt`, where `X` stands for a number of rounds you have test vectors for.
+3. Tests are called from following code in `testsuite/block_streams_tests.cc`: 
 ````cpp 
 TEST(aes, test_vectors) { 
 	testsuite::block_test_case("AES", 10)(); 
