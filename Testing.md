@@ -1,5 +1,3 @@
-# Testing 
-
 Our testsuite uses [googletest](https://github.com/google/googletest.git) library for testing. Crypto-functions are tested with test vectors. For each function type (hash functions, block ciphers etc.) we have a special class called `*_test_case` which extends `test_case`. From reading test vectors to preparing tested streams and underlying functions to test. Test case is constructed by a name of the function (which needs to agree with the name of the function in particular stream factory), and a number of function's rounds.
 
 ## Testing procedure 
