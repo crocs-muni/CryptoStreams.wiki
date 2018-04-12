@@ -23,7 +23,7 @@ An exemplary configuration for SHA-3 stream in EACirc:
 * `type` : `hash` selects class of hash functions.
 * `algorithm` specifies the hash function to use; see [table of hash functions](Hash-functions-list).
 * `input_size` defines the length of the hash function's input. It is in bytes, as operation on bits is not available right now.
-* `source` contains JSON subtree with source of data [Stream](https://github.com/crocs-muni/eacirc/wiki/Streams). Recommended are `counter` or strict avalanche criterion `sac-pcg32`.
+* `source` contains JSON subtree with source of data [Stream](https://github.com/crocs-muni/eacirc/wiki/Streams). Recommended are `counter` or strict avalanche criterion `sac`.
 * `round` limits the number of rounds for the selected algorithm.
 * `hash_size` is the length of the output hash in bytes for the algorithm (for supported lengths see [table of hash functions](Hash-functions-list)).
 
