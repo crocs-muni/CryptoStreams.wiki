@@ -1,4 +1,4 @@
-_Note that CAESAR project implementation is not working up to date. We will try to ix it as soon as possible._
+_Note that CAESAR project implementation is not working up to date. We will try to fix it as soon as possible._
 
 This project analyses the security of authenticated encryption candidates from the CAESAR competition (Competition for Authenticated Encryption: Security, Applicability, and Robustness). For more information on CAESAR candidates and competition background, see the [official CAESAR competition webpage](http://competitions.cr.yp.to/caesar.html).
 
