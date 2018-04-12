@@ -43,7 +43,7 @@ Specific streams are dedicated to cryptographical primitives as block ciphers, s
 * `exponential_distribution` with argument `lambda`. _If particles decay `lambda` times per second on average, how much time, in seconds, until the next one?_
 
 ## Modifiers streams
-These stream modifiers contain always inner JSON subtree with usually some cipher.
+These stream modifiers always contain inner JSON subtree with usually some cipher.
 
 ### Modifiers used as cryptoprimitive's input
 * `single_value_stream`: passes repeatedly same value. Initialized by the internal stream. Useful for repeating passing single value of other random streams.
