@@ -10,11 +10,11 @@ TODO: write documentation about generation.
 
 ### List of functions
 
-Specific groups of functions are dedicated to cryptographical contests eStream, SHA3 and CAESAR. Similar set of function is implemented in block ciphers stream. These streams are described in dedicated pages.
+Specific groups of cryptoprimitives are divided into 3 main classes: `block` ciphers (most of modern block ciphers and AES competition finalists are implemented), `stream` ciphers (with all eSTREAM competition candidates implemented), and `hash` functions (with all SHA-3 candidates). These classes are described in dedicated pages.
 
 * [Block ciphers](Block-ciphers) with config keyword `block`
-* [eStream](eStream) with config keyword `estream`
-* [SHA-3](SHA3) with config keyword `sha3`
+* [Stream ciphers](Stream-ciphers) with config keyword `stream_cipher`
+* [Hash functions](Hast-functions) with config keyword `hash`
 * [CAESAR](CAESAR) will be supported soon
 
 ### Direct access to generated data
