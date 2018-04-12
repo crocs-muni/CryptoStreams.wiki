@@ -32,6 +32,6 @@ Example of JSON subtree for AES reduced to 3 rounds in ECB that encrypts counter
 *  `block_size` specifies byte length of the input test vectors to the function. We require the output of this stream to be integer multiple of `block_size` (ideally equal to it).
 *  `plaintext` is JSON subtree with a [stream](Streams) of the plaintext input to the cipher. Plaintext size has to be multiple of `block-size`. Allowed values are specified in [stream](Streams) documentation.
 *  `key_size` specifies byte length of the key.
-*  `key` is JSON subtree with a [stream](Streams) of the key used in the cipher. Its size is equal to `key-size`. Allowed values are specified in [stream](Streams) documentation.
+*  `key` is JSON subtree with a [stream](Streams) of the key used in the cipher. Its size is equal to `key_size`. Allowed values are specified in [stream](Streams) documentation.
 *  `mode` specifies block cipher mode of operation. Only `ECB` is allowed now, `CBC` would be nice to have.
-*  `iv` is not used with `mode` `ECB`. In future, the meaning would be the same as `key-size` and `key`.
+*  `iv` is not used with `mode` `ECB`. In future, the meaning would be the same as `key_size` and `key`.
