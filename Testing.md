@@ -5,15 +5,15 @@ Our testsuite uses [googletest](https://github.com/google/googletest.git) librar
 Currently, we test hash functions, block ciphers and stream ciphers. General procedure is following with little differences for specific function types. The place where is testing process defined is `operator()` function, here is example how it is called for Abacus hash function: 
 
 ```cpp 
-testsuite::sha3_test_case("Abacus", 135)(); 
+testsuite::hash_test_case("Abacus", 135)(); 
 ```
-What happens next is reading test vector from testsuite/test-resources/sha3/Abacus/test-vectors-135.txt 
+What happens next is reading test vector from `testsuite/test-resources/hash/Abacus/test_vectors_135.txt`. 
 ````
-"sha3" is hardcoded in sha3_test_case 
+"hash" is hardcoded in hash_test_case 
 "Abacus" is name of function - argument of constructor 
 "135" is number of rounds - argument of constructor 
 ```` 
-and for each test vector, we test at least two different scenarios: 
+For each test vector, we test at least two different scenarios: 
 
 - **Implementation of raw hash function with read data** 
 	- function `test()` which each *test_case implements itself as it calls tested function type specific factory.
@@ -23,13 +23,13 @@ and for each test vector, we test at least two different scenarios:
 
 ### Testing of hash functions 
 
-Test vectors are loaded from `testsuite/test-resources/{sha3|other_hash}` and two test cases are tested: 
+Test vectors are loaded from `testsuite/test_resources/hash` and two test cases are tested: 
 1. Underlying raw hash function for the match with test vectors.
 2. Stream structure for the match with test vectors.
 
 Test vectors structure: 
 ```` 
-STRUCTURE OF TEST VECTORS (All present in testsuite/test-resources/sha3/{function-name}/test-vectors-{round-number}.txt) 
+STRUCTURE OF TEST VECTORS (All present in testsuite/test_resources/hash/{function-name}/test_vectors_{round-number}.txt) 
 {bitsize-of-plaintext} {plaintext in hex} 
 {ciphertext in hex} 
 {bitsize-of-plaintext2} {plaintext2 in hex} 
@@ -46,14 +46,14 @@ Example:
 
 ### Testing of block ciphers 
 
-Test vectors are loaded from `testsuite/test-resources/block` and three test cases are tested: 
+Test vectors are loaded from `testsuite/test_resources/block` and three test cases are tested: 
 1. Underlying raw hash function for the match with test vector.
 2.  Stream structure for the match with test vectors.
 3.  Plaintext is encrypted with stream structure and ciphertext decrypted by raw function plaintext equality is checked.
 
 Test vectors structure:
 ```` 
-STRUCTURE OF TEST VECTORS (All present in testsuite/test-resources/block/{function-name}/test-vectors-{round-number}.txt) 
+STRUCTURE OF TEST VECTORS (All present in testsuite/test_resources/block/{function-name}/test_vectors_{round-number}.txt) 
 {key in hex} 
 {plaintext in hex} 
 {ciphertext in hex} 
@@ -78,21 +78,21 @@ a9a1631bf4996954ebc093957b234589
 
 ### Testing of stream ciphers
 
-Test vectors are loaded from `testsuite/test-resources/estream` and three test cases are tested: 
+Test vectors are loaded from `testsuite/test_resources/stream_cipher` and three test cases are tested: 
 1. Underlying raw hash function for the match with test vector.
 2. Stream structure for the match with test vectors.
 3. Plaintext is encrypted with stream structure and ciphertext decrypted by raw function plaintext equality is checked.
 
 Test vectors structure: 
 ```` 
-STRUCTURE OF TEST VECTORS (All present in test-resources/estream/{function-name}/test-vectors-{round-number}.txt) 
+STRUCTURE OF TEST VECTORS (All present in test_resources/stream_cipher/{function-name}/test_vectors_{round-number}.txt) 
 {plaintext in hex} 
 {key in hex} 
-{initialization vector} 
+{initialization vector or keyword empty} 
 {ciphertext} 
 {plaintext2 in hex} 
 {key2 in hex} 
-{initialization vector2} 
+{initialization vector2 or keyword empty} 
 {ciphertext2} 
 
 STRUCTURE OF CIPHERTEXT two options: 
@@ -116,7 +116,7 @@ e1047ba9476bf8ff312c01b4345a7d8ca5792b0ad467313f1dc412b5fdce32410dea8b68bd774c36
 ## Adding new tests 
 Adding new tests with existing `test_case` should be very easy. Here are steps for adding tests for AES function: 
 1. Find out AES function string identifier. Open [block_factory](https://github.com/crocs-muni/CryptoStreams/blob/master/streams/block/block_factory.cpp) and you can see the name used is `"AES"`. 
-2. Safe the test vectors to file `testsuite/test-resources/block/AES/text-vectors-X.txt`, where `X` stands for a number of rounds you have test vectors for.
+2. Safe the test vectors to file `testsuite/test_resources/block/AES/text_vectors_X.txt`, where `X` stands for a number of rounds you have test vectors for.
 3. Tests are called from following code in `testsuite/block_streams_tests.cc`: 
 ````cpp 
 TEST(aes, test_vectors) { 
