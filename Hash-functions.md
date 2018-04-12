@@ -1,6 +1,6 @@
 Generator `hash` server as a base class for SHA-3 candidates functions and other hash functions.
 
-For more information on SHA-3 candidate hash functions and project background, see the [official SHA-3 competition webpage](http://csrc.nist.gov/groups/ST/hash/sha-3/index.html). Hash functions used in CryptoStreams should be enough documented at [hash functions list](Hash-functions-list)
+For more information on SHA-3 candidate hash functions and project background, see the [official SHA-3 competition webpage](http://csrc.nist.gov/groups/ST/hash/sha-3/index.html). Hash functions used in CryptoStreams should be enough documented at [hash functions list](Hash-functions-list).
 
 ## Project configuration
 
