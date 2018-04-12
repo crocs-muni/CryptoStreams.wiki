@@ -24,7 +24,7 @@
 [List of streams](Streams)  
 [Block ciphers](Block-ciphers)  
 [Stream ciphers](Stream-ciphers)  
-[Hash functions](Hash)  
+[Hash functions](Hash-functions)  
 WIP [CAESAR](CAESAR)  
 
 
