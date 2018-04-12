@@ -23,9 +23,9 @@
 
 [List of streams](Streams)  
 [Block ciphers](Block-ciphers)  
-[eStream](eStream)  
-[SHA-3](SHA3)  
-[CAESAR](CAESAR)  
+[Stream ciphers](Stream-ciphers)  
+[Hash functions](Hash)  
+WIP [CAESAR](CAESAR)  
 
 
 **Useful links**
