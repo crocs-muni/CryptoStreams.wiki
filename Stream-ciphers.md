@@ -1,10 +1,10 @@
-Table containing overview of stream functions included in CryptoStreams. Read more about [eStream project](http://www.ecrypt.eu.org/stream/project.html) on its website. Other functions are documented below finalists.
+A table containing an overview of stream functions included in CryptoStreams. Read more about [eStream project](http://www.ecrypt.eu.org/stream/project.html) on its website. Other functions are documented below finalists.
 
-There were 2 profiles of eSTREAM competition - hardware aimed functions and software aimed functions.
+There were two profiles of eSTREAM competition - hardware aimed functions and software aimed functions.
 
 ## Profile software finalists
 
-Cipher | State | NumRounds | Note | Licence | Webpage
+Cipher | State | NumRounds | Note | License | Webpage
 ----|----|----|----|----|----
 `HC-128` | ok | no (note 1) | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/hcpf.html)
 `Rabbit` | ok | 0-4 (4) (note 2) | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/rabbitpf.html)
@@ -12,13 +12,13 @@ Cipher | State | NumRounds | Note | Licence | Webpage
 `SOSEMANUK` | ok | 0-25 (25) (note 4) | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/sosemanukpf.html)
 
 * (note 1) HC-128 implementations remained unchanged. The `step` of HC is specific for given memory address. Note that HC has block size 512 bits (16 * 32 bits).
-* (note 2) Rabbit has no 4 rounds of key and iv setup, which is reduced by us. Therefore, this reduction is more similar to weakening the key (key with bias, or key of zeroes...), than common round reduction.
-* (note 3) Uses _double rounds_. It decrease the round counter by 2 and during these _double rounds_ are all state variables updated twice. Cannot be trivially splitted. Therefore running Salsa reduced to 1 round is the same, as 2 rounds.
-* (note 4) `SOSEMANUK` internaly uses `SERPENT` function reduced to 1 round. The number of rounds of `SOSEMANUK` is number of iterations of this SERPENT1.
+* (note 2) Rabbit has 4 rounds of key and iv setup, which is reduced by us. Therefore, this reduction is more similar to weakening the key (the key with bias, or key of zeroes...), than common round reduction.
+* (note 3) Uses _double rounds_. It decreases the round counter by 2 and during these _double rounds_ are all state variables updated twice. Cannot be trivially split. Therefore running Salsa reduced to 1 round is the same, as 2 rounds.
+* (note 4) `SOSEMANUK` internally uses `SERPENT` function reduced to 1 round. The number of rounds of `SOSEMANUK` is the number of iterations of this SERPENT1.
 
 ## Profile hardware finalists
 
-Cipher | State | NumRounds | Note | Licence | Webpage
+Cipher | State | NumRounds | Note | License | Webpage
 ----|----|----|----|----|----
 `Grain` | ok | **1**-13 (13) (note 1) | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/grainpf.html)
 `MICKEY` | ok | 0-8 | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/mickeypf.html)
@@ -26,11 +26,11 @@ Cipher | State | NumRounds | Note | Licence | Webpage
 |||||
 `F-FCSR` | ok | **1**-5 (5) | | Free for any use | [phase 3+](http://www.ecrypt.eu.org/stream/ffcsrpf.html)
 
-* (note 1) Grain do not use rounds. But we reduced the addition of the state to the keystream. The lower rounds you set, the fewer `uint32_t` of the state will `xored` to the state. Setting 0 rounds has the same behaviour as setting 1 round.
+* (note 1) Grain do not use rounds. But we reduced the addition of the state to the keystream. The lower rounds you set, the fewer `uint32_t` of the state will `xored` to the state. Setting 0 rounds has the same behavior as setting 1 round.
 
 ## Other stream ciphers
 
-Cipher | State | NumRounds | Key size (Bytes) | Licence | Note
+Cipher | State | NumRounds | Key size (Bytes) | License | Note
 ----|----|----|----|----|----
 `RC4` | working | not round-reduced | 5–256 | no | [implementation](https://github.com/B-Con/crypto-algorithms), [test vectors](https://boringssl.googlesource.com/boringssl/+/2490/crypto/cipher/test/cipher_test.txt)
 `Chacha` | working | 0-20 (20) | 32 | Free for any use | Successor of Salsa20, not directly eStream candidate | 
@@ -39,7 +39,7 @@ Cipher | State | NumRounds | Key size (Bytes) | Licence | Note
 
 *Please note that maintaining all the candidates is difficult, so we guarantee working state only for the finalists. We did our best to ensure correct implementation and round reductions for them.*
 
-Cipher | State | NumRounds | Note | Licence | Webpage
+Cipher | State | NumRounds | Note | License | Webpage
 ----|----|----|----|----|----
 `ABC` | no-run | - | passing same streams for output every time, not used | ? | [phase 2](http://www.ecrypt.eu.org/stream/abcp2.html) 
 `Achterbahn` | ok | n/a | | ? | [phase 2](http://www.ecrypt.eu.org/stream/achterbahnp2.html)  
@@ -84,13 +84,13 @@ Name of the function as submitted to the eStream competition.
 Working state in EACirc - 'ok'/'no-compile'/'no-run'/'no-code'.
 
 **NumRounds**  
-If a function can be reduced in number of rounds, allowed range is stated here. Standard number of rounds is written in parentheses.
+If a function can be reduced in the number of rounds, allowed range is stated here. The standard number of rounds is written in parentheses.
 
 **Note**
 Any further information, particularly regarding limiting the number of rounds.
 
-**Licence**  
-Licence of hash function's code. For more details, see function's webpage.
+**License**  
+The license of hash function's code. For more details, see function's webpage.
 
 **Webpage**  
-Link to webpage provided by the authors of the function, as submitted to SHA-3 competition.
+Link to the webpage provided by the authors of the function, as submitted to the SHA-3 competition.
