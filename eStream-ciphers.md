@@ -71,6 +71,11 @@ Cipher | State | NumRounds | Note | Licence | Webpage
 `Yamb` | no-compile (minGW), ok (MSVS) | n/a | used to compile! | ? | [phase 1](http://www.ecrypt.eu.org/stream/yamb.html)
 `Zk-Crypt` | no-run | - | | ? | [phase 2](http://www.ecrypt.eu.org/stream/zkcryptp2.html)
 
+## Other stream ciphers
+
+Cipher | State | NumRounds | Key size | Licence | Note
+----|----|----|----|----|----
+`RC4` | working | not round-reduced | 5–256 | no | [implementation](https://github.com/B-Con/crypto-algorithms), [test vectors](https://boringssl.googlesource.com/boringssl/+/2490/crypto/cipher/test/cipher_test.txt)
 
 **Cipher**  
 Name of the function as submitted to the eStream competition.
