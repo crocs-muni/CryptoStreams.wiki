@@ -1,3 +1,5 @@
+_Note that CAESAR project implementation is not working up to date. We will try to fix it as soon as possible._
+
 Comprehensive table of CAESAR candidates, their implementation and compilation status within EACirc. Further details about the competition can be found on [official homepage](http://competitions.cr.yp.to/caesar.html). All the implementations were taken from the [SUPERCOP repository](http://github.com/floodyberry/supercop) (a [benchmarking project](http://bench.cr.yp.to/supercop.html) by [VAMPIRE](http://hyperelliptic.org/ECRYPTII/vampire/)).
 
 Designers are advised that many existing applications use 80-bit, 128-bit, or 256-bit keys; 96-bit or 104-bit public message numbers; 0-bit secret message numbers; and 32, 64, 96, 128, or 160 extra bits (used for authentication) in ciphertext compared to plaintext. However, submissions are not required to support these sizes, and are not limited to these sizes. The maximal supported length of plaintext and associated data must be at least 64 kB.
