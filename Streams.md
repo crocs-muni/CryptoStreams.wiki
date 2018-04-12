@@ -1,16 +1,16 @@
 Streams classes are used for managing test vectors, their generation, saving and loading.
 
-Streams are identified by `type` in EACirc configuration file. Every stream has to be inheritted from abstract `stream` interface and provide implementation at least to method `next()` and _osize()_. Streams may be encapsulated to other streams, such as "plaintext generator" stream or postprocessed by output modification stream.
+Streams are identified by `type` in CryptoStreams configuration file. Every stream has to be inherited from abstract `stream` interface and provide implementation at least to method `next()` and `osize()`. Streams may be encapsulated to other streams, such as "plaintext generator" stream or postprocessed by output modification stream.
 
 Generalisation of data generation allows higher customizability and code reduction due to reusage of commonly used streams (like counter plaintext).
 
 ## Cryptographical function streams
 
-Specific streams are dedicated to cryptographical contests eStream, SHA3 and CAESAR. Similar set of function is implemented in block ciphers stream. These streams are described in dedicated pages.
+Specific streams are dedicated to cryptographical primitives as block ciphers, stream ciphers, and hash functions. These streams are described in dedicated pages.
 
 * [Block ciphers](Block-ciphers) with config keyword `block`
-* [eStream](eStream) with config keyword `estream`
-* [SHA-3](SHA3) with config keyword `sha3`
+* [Stream ciphers](Stream-ciphers) with config keyword `stream-cipher`
+* [Hash functions](Hash-functions) with config keyword `hash`
 * [CAESAR](CAESAR) is currently not supported
 
 
