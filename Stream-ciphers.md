@@ -1,6 +1,6 @@
-Table containing some useful information about the eStream candidate functions along with links to detailed information on [eStream project](http://www.ecrypt.eu.org/stream/project.html)'s website. All ciphers considered were taken from their last successful phase in the competition.
+Table containing overview of stream functions included in CryptoStreams. Read more about [eStream project](http://www.ecrypt.eu.org/stream/project.html) on its website. Other functions are documented below finalists.
 
-There were 2 profiles of eSTREAM competition - hardware aimed functions and general software aimed functions.
+There were 2 profiles of eSTREAM competition - hardware aimed functions and software aimed functions.
 
 ## Profile software finalists
 
@@ -9,7 +9,6 @@ Cipher | State | NumRounds | Note | Licence | Webpage
 `HC-128` | ok | no (note 1) | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/hcpf.html)
 `Rabbit` | ok | 0-4 (4) (note 2) | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/rabbitpf.html)
 `Salsa20` | ok | 0-20 (20) (note 3) | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/salsa20pf.html)
-`Chacha` | ok | 0-20 (20) | Successor of Salsa20, not directly eStream candidate | Free for any use | 
 `SOSEMANUK` | ok | 0-25 (25) (note 4) | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/sosemanukpf.html)
 
 * (note 1) HC-128 implementations remained unchanged. The `step` of HC is specific for given memory address. Note that HC has block size 512 bits (16 * 32 bits).
@@ -28,6 +27,13 @@ Cipher | State | NumRounds | Note | Licence | Webpage
 `F-FCSR` | ok | **1**-5 (5) | | Free for any use | [phase 3+](http://www.ecrypt.eu.org/stream/ffcsrpf.html)
 
 * (note 1) Grain do not use rounds. But we reduced the addition of the state to the keystream. The lower rounds you set, the fewer `uint32_t` of the state will `xored` to the state. Setting 0 rounds has the same behaviour as setting 1 round.
+
+## Other stream ciphers
+
+Cipher | State | NumRounds | Key size (Bytes) | Licence | Note
+----|----|----|----|----|----
+`RC4` | working | not round-reduced | 5–256 | no | [implementation](https://github.com/B-Con/crypto-algorithms), [test vectors](https://boringssl.googlesource.com/boringssl/+/2490/crypto/cipher/test/cipher_test.txt)
+`Chacha` | working | 0-20 (20) | 32 | Free for any use | Successor of Salsa20, not directly eStream candidate | 
 
 ## Complete table of eSTREAM candidates
 
@@ -70,12 +76,6 @@ Cipher | State | NumRounds | Note | Licence | Webpage
 `WG` | ok | n/a | | ? | [phase 2](http://www.ecrypt.eu.org/stream/wgp2.html)
 `Yamb` | no-compile (minGW), ok (MSVS) | n/a | used to compile! | ? | [phase 1](http://www.ecrypt.eu.org/stream/yamb.html)
 `Zk-Crypt` | no-run | - | | ? | [phase 2](http://www.ecrypt.eu.org/stream/zkcryptp2.html)
-
-## Other stream ciphers
-
-Cipher | State | NumRounds | Key size | Licence | Note
-----|----|----|----|----|----
-`RC4` | working | not round-reduced | 5–256 | no | [implementation](https://github.com/B-Con/crypto-algorithms), [test vectors](https://boringssl.googlesource.com/boringssl/+/2490/crypto/cipher/test/cipher_test.txt)
 
 **Cipher**  
 Name of the function as submitted to the eStream competition.
