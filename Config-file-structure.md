@@ -3,7 +3,7 @@ Exemplary config file:
 ```json
 {
     "notes" : "AES three rounds with basic setup",
-    "file_name": "selected/output/file_name.bin",
+    "file_name": "optional/output/file_name.bin",
     "seed" : "1fe40505e131963c",
     "tv_size" : 16,
     "tv_count" : 1000,
