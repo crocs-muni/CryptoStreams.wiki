@@ -4,7 +4,7 @@ There were two profiles of eSTREAM competition - hardware aimed functions and so
 
 ## Profile software finalists
 
-Cipher | State | Default rounds | Detailed rounds | Note | License | Webpage
+Cipher | State | Default rounds | Detailed rounds | Note | License | References
 ----|----|----|----|----|----|----
 `HC-128` | ok | no | no (note 1) | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/hcpf.html)
 `Rabbit` | ok | 4 | 0-4(4) (note 2) | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/rabbitpf.html)
@@ -18,7 +18,7 @@ Cipher | State | Default rounds | Detailed rounds | Note | License | Webpage
 
 ## Profile hardware finalists
 
-Cipher | State | Default rounds | Detailed rounds | Note | License | Webpage
+Cipher | State | Default rounds | Detailed rounds | Note | License | References
 ----|----|----|----|----|----|----
 `Grain` | ok | 13 | **1**-13 (13) (note 1) | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/grainpf.html)
 `MICKEY` | ok | 0-8 | 0-8 | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/mickeypf.html)
@@ -39,7 +39,7 @@ Cipher | State | Default rounds | Detailed rounds | Key size (Bytes) | License |
 
 *Please note that maintaining all the candidates is difficult, so we guarantee working state only for the finalists. We did our best to ensure correct implementation and round reductions for them.*
 
-Cipher | State | Default rounds | Detailed rounds | Note | License | Webpage
+Cipher | State | Default rounds | Detailed rounds | Note | License | References
 ----|----|----|----|----|----|----
 `ABC` | no-run | - | - | passing same streams for output every time, not used | ? | [phase 2](http://www.ecrypt.eu.org/stream/abcp2.html) 
 `Achterbahn` | ok | n/a | n/a | | ? | [phase 2](http://www.ecrypt.eu.org/stream/achterbahnp2.html)  
