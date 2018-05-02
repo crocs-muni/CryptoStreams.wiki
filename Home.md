@@ -14,7 +14,7 @@ Specific groups of cryptoprimitives are divided into 3 main classes: `block` cip
 
 * [Block ciphers](Block-ciphers) with config keyword `block`
 * [Stream ciphers](Stream-ciphers) with config keyword `stream_cipher`
-* [Hash functions](Hast-functions) with config keyword `hash`
+* [Hash functions](Hash-functions) with config keyword `hash`
 * [CAESAR](CAESAR) will be supported soon
 
 ### Direct access to generated data
