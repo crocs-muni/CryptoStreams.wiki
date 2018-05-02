@@ -15,4 +15,9 @@ Cipher name (used in `algorithm`) | State | Default rounds | Detailed rounds | B
 `TRIPLE-DES` | working | 16 | 16 | 8 | 21 | 3-DES, 21 B expanded to 24 B | no | [implementation](https://github.com/B-Con/crypto-algorithms), [test vectors](https://github.com/ircmaxell/PHP-PasswordLib/blob/master/test/Data/Vectors/triple-des-3-key-192-64.unverified.test-vectors)
 `TEA` | working | 32 | 32 | 8 | 16 |  | no | [implementation](https://en.wikipedia.org/wiki/Tiny_Encryption_Algorithm), [test vectors](https://answers.launchpad.net/pycrypto/+question/39595)
 ||
-`GOST` | working | 32 | 32 | 8 | 32 |  | no | implementation, test vectors
+`KASUMI` | working | 8 | 8 | 8 | 16 |  | no | implementation, test vectors
+`KUZNYECHIK` | working | 10 | 10 | 16 | 32 |  | no | implementation, test vectors
+`MISTY1` | working | 4 | 4*n | 8 | 16 |  | no | implementation, test vectors
+`NOEKEON` | working | 16 | 16 | 16 | 16 |  | no | implementation, test vectors
+`SHACAL2` | working | 80 | 80 | 32 | 16-64 |  | no | implementation, test vectors
+`XTEA` | working | 32 | 32 | 8 | 16 |  | no | implementation, test vectors
