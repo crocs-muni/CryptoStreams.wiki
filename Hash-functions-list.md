@@ -23,7 +23,7 @@ Hash function | Hash size (bytes) | Default rounds | Detailed rounds | State | N
 `DCH` | 28, 32, 48, 64 | 4 | 0-x (4) | ok |  | -
 `DynamicSHA` | 28, 32, 48, 64 | 16 | 0-16 (16) | ok (1) | | -
 `DynamicSHA2` | 28, 32, 48, 64 | 17 | 1-17 (17) | ok (1) | | -
-`ECHO` | 1-x | 8,10 | 1-x l<=32 ? (8) : (10) |  | ok | [webpage](http://crypto.rd.francetelecom.com/echo/)
+`ECHO` | 1-x | 8,10 | 1-x l<=32 ? (8) : (10) | ok | | [webpage](http://crypto.rd.francetelecom.com/echo/)
 `Hamsi` | 28, 32, 48, 64 | 3, 6 | 0-x (l<=32 3 : 6) | ok | final has extra 6/12 rounds, when limitted rounds then extra numRounds | [webpage](http://homes.esat.kuleuven.be/~okucuk/hamsi/index.html)
 `Lesamnta`| 28, 32, 48, 64 | 32 | 0-32 (32) | ok |  | [webpage](http://www.hitachi.com/rd/yrl/crypto/lesamnta/)
 `Luffa` | 28, 32, 48, 64 | 8 | 0-8 (8) | ok | | [webpage](http://www.hitachi.com/rd/yrl/crypto/luffa/)
@@ -42,7 +42,7 @@ Hash function | Hash size (bytes) | Default rounds | Detailed rounds | State | N
 `Blender` | any divsible by 2 | 32 | 0-x (32) | ok | round limiting probably does nothing | -
 `BMW`| 28, 32, 48, 64 | 16 | 0-16 (16) | ok | name: Blue Midnight Wish | [webpage](http://www.q2s.ntnu.no/sha3_nist_competition/start)
 `Boole` | 1-64 | 16 | 0-x (16) | ok | Limiting rounds influences only some register copying (probably not interesting) | -
-`CHI` | 28, 32, 48, 64 | 20, 40 | 20,40 | 0-x (l<37.5 ? 20 : 40) | ok | similar small number of rounds (1,2,3 etc) may have same functionality | [webpage](http://www.qualcomm.com.au/CHI.html)
+`CHI` | 28, 32, 48, 64 | 20, 40 | 0-x (l<37.5 ? 20 : 40) | ok | similar small number of rounds (1,2,3 etc) may have same functionality | [webpage](http://www.qualcomm.com.au/CHI.html)
 `CRUNCH` | 28, 32, 48, 64 | 244 | 0-x (224) | ok | rounds less than 34 may do nothing (Why? Ondrej writes so.) | -
 `ECOH` | | | | no-compile | | -
 `EDON` | 28, 32, 48, 64 | n/a | n/a | ok | | -
