@@ -57,7 +57,7 @@ Hash function | Hash size (bytes) | Default rounds | Detailed rounds | State | N
 `MeshHash` | 1-4095 | 32 | (32) | ok  | number of rounds is internally multiplied by 8, limiting number of rounds probably does nothing | -
 `NaSHA` | 28, 32, 48, 64 | n/a | n/a | ok | | [webpage](http://inf.ugd.edu.mk/images/stories/file/Mileva/nasha_hf.html)
 `SANDstorm` | | | | no-compile | | -
-`Sarmal` |28, 32, 48, 64 | 16, 20 | l<=32 ? 0-16 (16) : 0-20 (20)  ok | |  | -
+`Sarmal` |28, 32, 48, 64 | 16, 20 | l<=32 ? 0-16 (16) : 0-20 (20)  | ok |  | -
 `Sgail` | | | | no-code | | [webpage](http://www.allicient.co.uk/sgail/)
 `Shabal` | 24, 28, 32, 48, 64 | n/a | n/a | ok |  | [webpage](http://www.shabal.com/)
 `SHAMATA` | 28, 32, 48, 64 | n/a | n/a | ok |  | [webpage](http://www.uekae.tubitak.gov.tr/home.do?ot=1&sid=601&pid=547)
