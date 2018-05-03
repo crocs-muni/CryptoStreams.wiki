@@ -1,4 +1,4 @@
-_All following functions are fully working. The license is either "free to use," or BSD/MIT. For concrete information, see the header of each ciphers' source code._
+_All the following functions are fully working. The license is either "free to use," or BSD/MIT. For concrete information, see the header of each ciphers' source code._
 
 Cipher name (used in `algorithm`) | Default rounds (1) | Detailed rounds | Block-size Bytes | Key-size Bytes | Note | Code source
 ----|----|----|----|----|----|----
