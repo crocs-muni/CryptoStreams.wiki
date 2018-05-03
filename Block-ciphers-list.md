@@ -20,5 +20,4 @@ Cipher name (used in `algorithm`) | State | Default rounds | Detailed rounds | B
 `MISTY1` | working | 4 | 4*n | 8 | 16 |  | no | [implementation](https://github.com/randombit/botan/tree/release-2/src/lib/block/misty1), [test vectors](https://www.cosic.esat.kuleuven.be/nessie/testvectors/)
 `NOEKEON` | working | 16 | 16 | 16 | 16 |  | no | [implementation](https://github.com/randombit/botan/tree/release-2/src/lib/block/noekeon), [test vectors](https://www.cosic.esat.kuleuven.be/nessie/testvectors/)
 `SHACAL2` | working | 80 | 80 | 32 | 16-64 |  | no | [implementation](https://github.com/randombit/botan/tree/release-2/src/lib/block/shacal2), [test vectors](https://www.cosic.esat.kuleuven.be/nessie/testvectors/)
-`XTEA` | working | 32 | 32 | 8 | 16 |  | no | [implementation](https://github.com/randombit/botan/tree/release-2/src/lib/block/xtea), [test vectors](https://github.com/randombit/botan/blob/master/src/tests
-    /data/block/xtea.vec)
+`XTEA` | working | 32 | 32 | 8 | 16 |  | no | [implementation](https://github.com/randombit/botan/tree/release-2/src/lib/block/xtea), [test vectors](https://github.com/randombit/botan/blob/master/src/tests/data/block/xtea.vec)
