@@ -1,3 +1,5 @@
+_All following functions are fully working. The license is either "free to use," or BSD/MIT. For concrete information, see the header of each ciphers' source code._
+
 Cipher name (used in `algorithm`) | Default rounds | Detailed rounds | Block-size Bytes | Key-size Bytes | Note | Code source
 ----|----|----|----|----|----|----
 `AES` | 10 | 10 | 16 | 16 |  | [implementation](https://github.com/kokke/tiny-AES128-C)
