@@ -7,7 +7,7 @@ Stream ciphers from eSTREAM competition and selected other ciphers. For more inf
     "algorithm" : "Salsa20",
     "round" : 3,
     "block_size" : 16,
-    "plaintext_type" : {
+    "plaintext" : {
         "type" : "counter"
     },
     "key_size" : 16,
