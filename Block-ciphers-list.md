@@ -23,5 +23,10 @@ Cipher name (used in `algorithm`) | Default rounds (1) | Detailed rounds | Block
 `NOEKEON` | 16 | 16 | 16 | 16 |  | [implementation](https://github.com/randombit/botan/tree/release-2/src/lib/block/noekeon), [test vectors](https://www.cosic.esat.kuleuven.be/nessie/testvectors/)
 `SHACAL2` | 80 | 80 | 32 | 16-64 |  | [implementation](https://github.com/randombit/botan/tree/release-2/src/lib/block/shacal2), [test vectors](https://www.cosic.esat.kuleuven.be/nessie/testvectors/)
 `XTEA` | 32 | 32 | 8 | 16 |  | [implementation](https://github.com/randombit/botan/tree/release-2/src/lib/block/xtea), [test vectors](https://github.com/randombit/botan/blob/master/src/tests/data/block/xtea.vec)
+`ARIA` | 12 | 12/14/16 | 16 | 16/24/32 | note | link
+`CAMELLIA` | 18 | 18 or 24 | 16 | 16/24/32 | note | link
+`CAST` | 12 | 12 or 16 | 8 | 5-16 | note | link
+`IDEA` | 8 | 8.5 | 8 | 16 | note | link
+`SEED` | 16 | 16 | 16 | 16 | note | link
 
 * (1) As the default number of rounds we denote the number of rounds for 128-bit block and 128-bit key version of the function.
