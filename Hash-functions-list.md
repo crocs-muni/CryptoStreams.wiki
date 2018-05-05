@@ -78,7 +78,7 @@ Hash function | Hash size (bytes) | Default rounds | Detailed rounds | State | N
 ----|----|----|----|----|----|----
 `Gost` | 32 | 32 | 0-32 | ok |  | 
 `MD5` | 16 | 64 | 0-64 | ok |  | 
-`RIPMD160` | 20 | 20 | 80 | ok |  | 
+`RIPMD160` | 20 | 80 | 80 | ok |  | 
 `SHA1` | 20 | 80 | 80 | ok |  | 
 `SHA256` | 32 | 64 | 64 | ok |  | 
 `Tiger` | 24 | 23 | 23 | ok |  | 
