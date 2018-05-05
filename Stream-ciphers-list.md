@@ -21,7 +21,7 @@ Cipher | State | Default rounds | Detailed rounds | Note | License | References
 Cipher | State | Default rounds | Detailed rounds | Note | License | References
 ----|----|----|----|----|----|----
 `Grain` | ok | 13 | **1**-13 (13) (note 1) | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/grainpf.html)
-`MICKEY` | ok | 0-8 | 0-8 | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/mickeypf.html)
+`MICKEY` | ok | 8 | 0-8 | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/mickeypf.html)
 `Trivium` | ok | 9 | 0-9 (9) | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/triviumpf.html)
 |||||
 `F-FCSR` | ok | 5 | **1**-5 (5) | | Free for any use | [phase 3+](http://www.ecrypt.eu.org/stream/ffcsrpf.html)
@@ -65,7 +65,7 @@ Cipher | State | Default rounds | Detailed rounds | Note | License | References
 `Pomaranch` | ok | n/a | n/a | | Free for noncommercial use | [phase 3](http://www.ecrypt.eu.org/stream/pomaranchp3.html)
 `Py` | ok | n/a | n/a | | ? | [phase 2](http://www.ecrypt.eu.org/stream/pyp2.html)
 `Rabbit` | ok | 4 | 1-4 (4) iterations of keystream preparation | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/rabbitpf.html)
-`Salsa20` | ok | 20/12 | 1-20 (20/12) | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/salsa20pf.html)
+`Salsa20` | ok | 20 | 1-20 (20/12) | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/salsa20pf.html)
 `SFINKS` | ok | n/a | n/a | | ? | [phase 1](http://www.ecrypt.eu.org/stream/sfinks.html)
 `SOSEMANUK` | ok | 25 | 1-25 (25) | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/sosemanukpf.html)
 `SSS` | no-code | - | - | | ? | [phase 1](http://www.ecrypt.eu.org/stream/sss.html)
