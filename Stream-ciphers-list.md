@@ -4,7 +4,7 @@ There were two profiles of eSTREAM competition - hardware aimed functions and so
 
 ## Profile software finalists
 
-Cipher | | Default rounds | Detailed rounds | Note | References
+Cipher | Default rounds | Detailed rounds | Note | References
 ----|----|----|----|----
 `HC-128` | no | no (note 1) | | [portfolio](http://www.ecrypt.eu.org/stream/hcpf.html)
 `Rabbit` | 4 | 0-4(4) (note 2) | | [portfolio](http://www.ecrypt.eu.org/stream/rabbitpf.html)
@@ -19,7 +19,7 @@ Cipher | | Default rounds | Detailed rounds | Note | References
 ## Profile hardware finalists
 
 Cipher | Default rounds | Detailed rounds | Note | References
-----|----|----|----|----|----
+----|----|----|----|----
 `Grain` | 13 | **1**-13 (13) (note 1) | | [portfolio](http://www.ecrypt.eu.org/stream/grainpf.html)
 `MICKEY` | 8 | 0-8 | | [portfolio](http://www.ecrypt.eu.org/stream/mickeypf.html)
 `Trivium` | 9 | 0-9 (9) | | [portfolio](http://www.ecrypt.eu.org/stream/triviumpf.html)
