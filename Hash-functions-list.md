@@ -80,7 +80,7 @@ Hash function | Hash size (bytes) | Default rounds | Detailed rounds | Note | Re
 `MD5` | 16 | 64 | 0-64 | | 
 `RIPMD160` | 20 | 80 | 80 | | 
 `SHA1` | 20 | 80 | 80 | | 
-`SHA256` | 32 | 64 | 64 | | 
+`SHA2` | 32 | 64 | 64 | | 
 `Tiger` | 24 | 23 | 23 | | 
 `Whirlpool` | 64 | 10 | 10 | | 
 
