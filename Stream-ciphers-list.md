@@ -35,7 +35,7 @@ Cipher | Default rounds | Detailed rounds | Key size (Bytes) | Note
 `RC4` | - | not round-reduced | 5–256 | [implementation](https://github.com/B-Con/crypto-algorithms), [test vectors](https://boringssl.googlesource.com/boringssl/+/2490/crypto/cipher/test/cipher_test.txt)
 `Chacha` | 20 | 0-20 (20) | 32 | Successor of Salsa20, not directly eStream candidate | 
 
-## Complete table of eSTREAM candidates
+## Remaining eSTREAM candidates
 
 *Please note that maintaining all the candidates is difficult, so we guarantee working state only for the finalists. We did our best to ensure correct implementation and round reductions for them.*
 
@@ -50,12 +50,9 @@ Cipher | Default rounds | Detailed rounds | Note | References
 `Edon80` | - | - | cannot use 128b IV (only 80b), no-run | [phase 3](http://www.ecrypt.eu.org/stream/edon80p3.html)
 `Frogbit` | - | - | no-run | [phase 1](http://www.ecrypt.eu.org/stream/frogbit.html)
 `Fubuki` | 4 | 1-32 (4) | | [phase 1](http://www.ecrypt.eu.org/stream/cryptmtfubuki.html)
-`Grain` | 13 | 1-13 (13) | | [portfolio](http://www.ecrypt.eu.org/stream/grainpf.html)
-`HC-128` || - | - | | [portfolio](http://www.ecrypt.eu.org/stream/hcpf.html)
 `Hermes` | 10 | 1-13 (10) | | [phase 2](http://www.ecrypt.eu.org/stream/hermes8p2.html)
 `LEX` | 10 | 1-10 (10) | rounds up to 14 when altering internal constant, rounds only limit number of output bytes (4 per round), not their strength! | [phase 3](http://www.ecrypt.eu.org/stream/lexp3.html)
 `MAG` | n/a | n/a | | [phase 1](http://www.ecrypt.eu.org/stream/mag.html)
-`MICKEY` | n/a | n/a | no-cycles | [portfolio](http://www.ecrypt.eu.org/stream/mickeypf.html)
 `Mir-1` | n/a | n/a | | [phase 1](http://www.ecrypt.eu.org/stream/mir1.html)
 `Moustique` | - | - | no-compile | [phase 3](http://www.ecrypt.eu.org/stream/mosquitop3.html)
 `NLS` | - | - | no-compile | [phase 3](http://www.ecrypt.eu.org/stream/nlsp3.html)
@@ -63,13 +60,9 @@ Cipher | Default rounds | Detailed rounds | Note | References
 `Polar Bear` | - | - | no-compile | [phase 2](http://www.ecrypt.eu.org/stream/polarbearp2.html)
 `Pomaranch` | n/a | n/a | | [phase 3](http://www.ecrypt.eu.org/stream/pomaranchp3.html)
 `Py` | n/a | n/a | | [phase 2](http://www.ecrypt.eu.org/stream/pyp2.html)
-`Rabbit` | 4 | 1-4 (4) iterations of keystream preparation | | [portfolio](http://www.ecrypt.eu.org/stream/rabbitpf.html)
-`Salsa20` | 20 | 1-20 (20/12) | | [portfolio](http://www.ecrypt.eu.org/stream/salsa20pf.html)
 `SFINKS` | n/a | n/a | | [phase 1](http://www.ecrypt.eu.org/stream/sfinks.html)
-`SOSEMANUK` | 25 | 1-25 (25) | | [portfolio](http://www.ecrypt.eu.org/stream/sosemanukpf.html)
 `SSS` | - | - | no-code | [phase 1](http://www.ecrypt.eu.org/stream/sss.html)
 `TRBDK3 YAEA` | - | - | no-code | [phase 1](http://www.ecrypt.eu.org/stream/trbdk3.html)
-`Trivium` | - | Should be working!, no-compile (minGW), no-run (MSVS)  | [portfolio](http://www.ecrypt.eu.org/stream/triviumpf.html)
 `TSC-4` | 32 | 1-32 (32) | does not generate any output until round 9 | [phase 2](http://www.ecrypt.eu.org/stream/tsc3p2.html)
 `VEST` | - | - | no-code | [phase 2](http://www.ecrypt.eu.org/stream/vestp2.html)
 `WG` | n/a | n/a | | [phase 2](http://www.ecrypt.eu.org/stream/wgp2.html)
