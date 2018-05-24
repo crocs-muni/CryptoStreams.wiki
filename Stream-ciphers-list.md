@@ -21,7 +21,7 @@ Cipher | Default rounds | Detailed rounds | Note | References
 Cipher | Default rounds | Detailed rounds | Note | References
 ----|----|----|----|----
 `Grain` | 13 | **1**-13 (13) (note 1) | | [portfolio](http://www.ecrypt.eu.org/stream/grainpf.html)
-`MICKEY` | 8 | 0-8 | | [portfolio](http://www.ecrypt.eu.org/stream/mickeypf.html)
+`MICKEY` | 1 | 1 | | [portfolio](http://www.ecrypt.eu.org/stream/mickeypf.html)
 `Trivium` | 9 | 0-9 (9) | | [portfolio](http://www.ecrypt.eu.org/stream/triviumpf.html)
 |||||
 `F-FCSR` | 5 | **1**-5 (5) | | [phase 3+](http://www.ecrypt.eu.org/stream/ffcsrpf.html)
