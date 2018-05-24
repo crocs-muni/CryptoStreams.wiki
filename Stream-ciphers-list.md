@@ -48,7 +48,6 @@ Cipher | Default rounds | Detailed rounds | Note | References
 `DICING` | n/a | n/a | | [phase 2](http://www.ecrypt.eu.org/stream/dicingp2.html)
 `Dragon` | 16 | 0-16 `DRAGON_MIXING_STAGES` | | [phase 3](http://www.ecrypt.eu.org/stream/dragonp3.html)
 `Edon80` | - | - | cannot use 128b IV (only 80b), no-run | [phase 3](http://www.ecrypt.eu.org/stream/edon80p3.html)
-`F-FCSR` | n/a | n/a | | [phase 3+](http://www.ecrypt.eu.org/stream/ffcsrpf.html)
 `Frogbit` | - | - | no-run | [phase 1](http://www.ecrypt.eu.org/stream/frogbit.html)
 `Fubuki` | 4 | 1-32 (4) | | [phase 1](http://www.ecrypt.eu.org/stream/cryptmtfubuki.html)
 `Grain` | 13 | 1-13 (13) | | [portfolio](http://www.ecrypt.eu.org/stream/grainpf.html)
