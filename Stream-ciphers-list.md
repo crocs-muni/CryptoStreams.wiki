@@ -22,11 +22,12 @@ Cipher | Default rounds | Detailed rounds | Note | References
 ----|----|----|----|----
 `Grain` | 13 | **1**-13 (13) (note 1) | | [portfolio](http://www.ecrypt.eu.org/stream/grainpf.html)
 `MICKEY` | 1 | 1 | | [portfolio](http://www.ecrypt.eu.org/stream/mickeypf.html)
-`Trivium` | 9 | 0-9 (9) | | [portfolio](http://www.ecrypt.eu.org/stream/triviumpf.html)
+`Trivium` | 9 | 0-9 (9) (note 2) | | [portfolio](http://www.ecrypt.eu.org/stream/triviumpf.html)
 |||||
-`F-FCSR` | 5 | **1**-5 (5) | | [phase 3+](http://www.ecrypt.eu.org/stream/ffcsrpf.html)
+`F-FCSR` | 5 | **1**-5 (5) (note 1) | | [phase 3+](http://www.ecrypt.eu.org/stream/ffcsrpf.html)
 
-* (note 1) Grain do not use rounds. But we reduced the addition of the state to the keystream. The lower rounds you set, the fewer `uint32_t` of the state will `xored` to the state. Setting 0 rounds has the same behavior as setting 1 round.
+* (note 1) Grain and F-FCSR do not use rounds. But we reduced the addition of the state to the keystream. The lower rounds you set, the fewer bytes of the state will `xored` to the keystream. Setting 0 rounds has the same behavior as setting 1 round.
+* (note 2) Trivium has similarly as Rabbit 9 rounds of key and iv setup, which is reduced by us. Therefore, this reduction is more similar to weakening the key (the key with bias, or key of zeroes...), than common round reduction.
 
 ## Other stream ciphers
 
