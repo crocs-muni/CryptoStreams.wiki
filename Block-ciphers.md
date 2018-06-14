@@ -28,7 +28,7 @@ Example of JSON subtree for AES reduced to 3 rounds in ECB that encrypts counter
 ```
 
 *  `type` has to be `block` to use block ciphers.
-*  `init_frequency` can be either `only_once` or number. Number means after how many iterations, the algorithm is initialized with new key. The option `only_once` means the whole stream will use only single key.
+*  `init_frequency` can be either `only_once` or number as string. Number means after how many iterations, the algorithm is initialized with new key. The option `only_once` means the whole stream will use only single key.
 *  `algorithm` selects used block cipher. See the list [of implemented functions](Block-ciphers-list) for more information.
 *  `round` limits the `algorithm` cipher for given amount of rounds. 0 rounds mean no repetition of the internal loop, but it can still produce randomly looking output because of pre- and post-processing of the data.
 *  `block_size` specifies byte length of the input test vectors to the function. We require the output of this stream to be integer multiple of `block_size` (ideally equal to it).
