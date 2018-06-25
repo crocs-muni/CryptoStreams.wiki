@@ -14,7 +14,6 @@ Stream ciphers from eSTREAM competition and selected other ciphers. For more inf
     "key" : {
         "type" : "pcg32_stream"
     },
-    "mode" : "ECB",
     "iv" : {
         "type" : "false_stream"
     }
