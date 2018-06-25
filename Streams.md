@@ -17,22 +17,22 @@ Specific streams are dedicated to cryptographical primitives as block ciphers, s
 ## Streams for generation of the input (keys, plaintexts...)
 
 ### Trivial streams
-* `dummy-stream`: a stream that does nothing. It is controlled externally using `set_data(vec_cview data)` function.
+* `dummy_stream`: a stream that does nothing. It is controlled externally using `set_data(vec_cview data)` function.
 * `tuple_stream`: a stream consisting of multiple streams printed in given order. The internal streams are defined as JSON array in argument `sources` (`"sources":[{source1},{source2}...]`).
 
 
 ### Source only streams
-* `file-stream`: contains `path` to file, which is read as input.
-* `true-stream` and `false-stream`: generate vectors of ones, zeros respectively.
-* `mt19937-stream` and `pcg32-stream`: PRNG Mersenne Twister MT19937-64, PCG (faster and more statistically random, preferred)
+* `file_stream`: contains `path` to file, which is read as input.
+* `true_stream` and `false-stream`: generate vectors of ones, zeros respectively.
+* `mt19937_stream` and `pcg32-stream`: PRNG Mersenne Twister MT19937-64, PCG (faster and more statistically random, preferred)
 
 ### Types of plaintext (also only sources)
 * `counter`: generates increasing numbers. The first generated number vector is 1 (zero is omitted).
 * `random_start_counter`: same as `counter`, but starts with random initial value.
 * `sac` (Strict avalanche criterion): generates firstly random vector (source is PCG32); secondly the copy of the first vector with exactly one bit flipped. The position of the flipped bit is random.
-* `sac-fixed-position`: similar to SAC, but the position of bit flip is given by argument `position` (requires number).
-* `sac-2d-all-positions`: the first vector is random and then follows `(size * 8) - 1` copies of the original vector, with one bit flipped per copy.
-* `hw-counter`: generates all vectors with given hamming weight.
+* `sac_fixed_position`: similar to SAC, but the position of bit flip is given by argument `position` (requires number).
+* `sac_2d_all_positions`: the first vector is random and then follows `(size * 8) - 1` copies of the original vector, with one bit flipped per copy.
+* `hw_counter`: generates all vectors with given hamming weight.
   * `hw` (unsigned) sets-up target hamming weight.
   * `increase_hw` (Boolean) allows increase after generating all possible vectors (the number of vectors of length `l` with hamming weight at most `h` is (`l` over `h`).
   * `randomize_overflow` (Boolean) generates a new base random vector (from which is counted the target hamming weight) after generating all possible combinations.
@@ -56,6 +56,6 @@ These stream modifiers always contain inner JSON subtree with usually some ciphe
 * `repeating_stream`: repeats the same vector for `period` of calls.
 
 ### Cryptoprimitives' postprocessing streams
-* `xor-stream`: splits the input into two halves and XOR these two parts. Fits for checking `sac` and `rnd_plt_ctx_stream`.
+* `xor_stream`: splits the input into two halves and XOR these two parts. Fits for checking `sac` and `rnd_plt_ctx_stream`.
 * `column`: the ciphertext is transposed, and vectors are created from the `i`th bit of the ciphertext for `i` in range `size`.
-* `column-fixed-position`: every vector is created from the `position`th bit of the ciphertext. The `position` is a number argument in interval (0, `size`-1).
+* `column_fixed_position`: every vector is created from the `position`th bit of the ciphertext. The `position` is a number argument in interval (0, `size`-1).
