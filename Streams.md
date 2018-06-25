@@ -16,15 +16,17 @@ Specific streams are dedicated to cryptographical primitives as block ciphers, s
 
 ## Streams for generation of the input (keys, plaintexts...)
 
-### Trivial source only streams
+### Trivial streams
 * `dummy-stream`: a stream that does nothing. It is controlled externally using `set_data(vec_cview data)` function.
+* `tuple_stream`: a stream consisting of multiple streams printed in given order. The internal streams are defined as JSON array in argument `sources` (`"sources":[{source1},{source2}...]`).
+
+
+### Source only streams
 * `file-stream`: contains `path` to file, which is read as input.
 * `true-stream` and `false-stream`: generate vectors of ones, zeros respectively.
-* `mt19937-stream` and `pcg32-stream`: use PRNG Mersenne Twister MT19937-64, PCG generation (faster and more statistically random, preferred)
+* `mt19937-stream` and `pcg32-stream`: PRNG Mersenne Twister MT19937-64, PCG (faster and more statistically random, preferred)
 
 ### Types of plaintext (also only sources)
-* `rnd_plt_ctx_stream`: generates random plaintext and computes corresponding ciphertext. The output is concatenation of this (plaintext, ciphertext) pair.
-* `rho_stream`: output of the tested function is fed as its input for next call. It starts with plaintext of zeros.
 * `counter`: generates increasing numbers. The first generated number vector is 1 (zero is omitted).
 * `random_start_counter`: same as `counter`, but starts with random initial value.
 * `sac` (Strict avalanche criterion): generates firstly random vector (source is PCG32); secondly the copy of the first vector with exactly one bit flipped. The position of the flipped bit is random.
@@ -41,6 +43,10 @@ Specific streams are dedicated to cryptographical primitives as block ciphers, s
 * `normal_distribution` similar to `binomial_distribution` using normal distribution with `mean` and `std_dev` arguments. The generated real value is cut to 4 sigmas and this value is projected to the byte value.
 * `poisson_distribution` Poisson distribution has an argument `mean`. _If an event occurs `mean` times a minute on average, how often is it that it occurs N times in one minute? Output N_
 * `exponential_distribution` with argument `lambda`. _If particles decay `lambda` times per second on average, how much time, in seconds, until the next one?_
+
+## Pipes
+* `pipe_in_stream`: the beginning of the pipe - passes data from the source via `next()` and allows the other end of pipe to read these data. Identification is by string in argument `id`. The source `id` has to be unique, else the behavior is undefined.
+* `pipe_out_stream`: the end of pipe - copies data from the pipe source. Identified by `id`, there can be multiple `pipe_out_streams` with same `id`. The `id` of pipe output has to fit some input, else the behavior is undefined.
 
 ## Modifiers streams
 These stream modifiers always contain inner JSON subtree with usually some cipher.
