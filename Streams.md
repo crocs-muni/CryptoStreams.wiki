@@ -57,5 +57,5 @@ These stream modifiers always contain inner JSON subtree with usually some ciphe
 
 ### Cryptoprimitives' postprocessing streams
 * `xor-stream`: splits the input into two halves and XOR these two parts. Fits for checking `sac` and `rnd_plt_ctx_stream`.
-* `column-stream`: the ciphertext is transposed, and vectors are created from the `i`th bit of the ciphertext for `i` in range `size`.
+* `column`: the ciphertext is transposed, and vectors are created from the `i`th bit of the ciphertext for `i` in range `size`.
 * `column-fixed-position`: every vector is created from the `position`th bit of the ciphertext. The `position` is a number argument in interval (0, `size`-1).
