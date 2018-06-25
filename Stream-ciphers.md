@@ -10,10 +10,11 @@ Stream ciphers from eSTREAM competition and selected other ciphers. For more inf
     "plaintext" : {
         "type" : "counter"
     },
-    "key_size" : 16,
+    "key_size" : 32,
     "key" : {
         "type" : "pcg32_stream"
     },
+    "iv_size" : 8,
     "iv" : {
         "type" : "false_stream"
     }
