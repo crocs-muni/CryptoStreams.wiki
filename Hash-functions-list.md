@@ -8,6 +8,7 @@ Hash function | Hash size (bytes) | Default rounds | Detailed rounds | Note | Re
 `Grostl` | 1-64 | 10 | l<=32 ? 0-10 (10) : 2-x (14) | in higher variant rounds are executed in pairs | [webpage](http://www.groestl.info/)
 `JH` | 28, 32, 48, 64 | 42 | 0-x (42) | | [webpage](http://www3.ntu.edu.sg/home/wuhj/research/jh/)
 `Keccak` | 28, 32, 48, 64 | 24 | 0-24 | may support arbitrary output length, set hash-size 0 | [webpage](http://keccak.noekeon.org/)
+`SHA3` | 28, 32, 48, 64 | 24 | 0-24 | Keccak with some constants changed after the competition | [webpage](http://keccak.noekeon.org/)
 `Skein` | 1-64 | 72 | 0-72 (80 for 128 B) | | [webpage](http://www.skein-hash.info/)
 
 
