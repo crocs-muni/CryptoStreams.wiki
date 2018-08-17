@@ -3,7 +3,7 @@ Stream ciphers from eSTREAM competition and selected other ciphers. For more inf
 ## Project configuration
 ```JSON
 "stream" : {
-    "type" : "stream-cipher",
+    "type" : "stream_cipher",
     "algorithm" : "Salsa20",
     "round" : 3,
     "block_size" : 16,
