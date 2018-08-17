@@ -23,7 +23,7 @@ Specific streams are dedicated to cryptographical primitives as block ciphers, s
 
 ### Source only streams
 * `file_stream`: contains `path` to file, which is read as input.
-* `true_stream` and `false-stream`: generate vectors of ones, zeros respectively.
+* `true_stream` and `false_stream`: generate vectors of ones, zeros respectively.
 * `mt19937_stream` and `pcg32-stream`: PRNG Mersenne Twister MT19937-64, PCG (faster and more statistically random, preferred)
 
 ### Types of plaintext (also only sources)
