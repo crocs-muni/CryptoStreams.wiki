@@ -33,7 +33,7 @@ Cipher | Default rounds | Detailed rounds | Note | References
 
 Cipher | Default rounds | Detailed rounds | Key size (Bytes) | Note
 ----|----|----|----|----
-`RC4` | - | not round-reduced | 5–256 | [implementation](https://github.com/B-Con/crypto-algorithms), [test vectors](https://boringssl.googlesource.com/boringssl/+/2490/crypto/cipher/test/cipher_test.txt)
+`RC4` | 1 | not round-reduced | 5–256 | [implementation](https://github.com/B-Con/crypto-algorithms), [test vectors](https://boringssl.googlesource.com/boringssl/+/2490/crypto/cipher/test/cipher_test.txt)
 `Chacha` | 20 | 0-20 (20) | 32 | Successor of Salsa20, not directly eStream candidate | 
 
 ## Remaining eSTREAM candidates
