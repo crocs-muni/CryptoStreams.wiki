@@ -11,6 +11,7 @@ Specific streams are dedicated to cryptographical primitives as block ciphers, s
 * [Block ciphers](Block-ciphers) with config keyword `block`.
 * [Stream ciphers](Stream-ciphers) with config keyword `stream-cipher`.
 * [Hash functions](Hash-functions) with config keyword `hash`.
+* [PRNGs](PRNGs) with config keyword `prng`
 * [CAESAR](CAESAR) competition candidates are currently not supported.
 
 
