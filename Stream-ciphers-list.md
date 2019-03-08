@@ -49,7 +49,7 @@ Cipher | Default rounds | Detailed rounds | Note | References
 `DICING` | n/a | n/a | | [phase 2](http://www.ecrypt.eu.org/stream/dicingp2.html)
 `Dragon` | 16 | 0-16 `DRAGON_MIXING_STAGES` | | [phase 3](http://www.ecrypt.eu.org/stream/dragonp3.html)
 `Edon80` | - | - | cannot use 128b IV (only 80b), no-run | [phase 3](http://www.ecrypt.eu.org/stream/edon80p3.html)
-`Frogbit` | - | - | no-run | [phase 1](http://www.ecrypt.eu.org/stream/frogbit.html)
+`Frogbit` | - | - | no-code | [phase 1](http://www.ecrypt.eu.org/stream/frogbit.html)
 `Fubuki` | 4 | 1-32 (4) | | [phase 1](http://www.ecrypt.eu.org/stream/cryptmtfubuki.html)
 `Hermes` | 10 | 1-13 (10) | | [phase 2](http://www.ecrypt.eu.org/stream/hermes8p2.html)
 `LEX` | 10 | 1-10 (10) | rounds up to 14 when altering internal constant, rounds only limit number of output bytes (4 per round), not their strength! | [phase 3](http://www.ecrypt.eu.org/stream/lexp3.html)
