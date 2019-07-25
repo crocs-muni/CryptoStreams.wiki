@@ -38,6 +38,7 @@ Specific streams are dedicated to cryptographical primitives as block ciphers, s
   * `hw` (unsigned) sets-up target hamming weight.
   * `increase_hw` (Boolean) allows increase after generating all possible vectors (the number of vectors of length `l` with hamming weight at most `h` is (`l` over `h`).
   * `randomize_overflow` (Boolean) generates a new base random vector (from which is counted the target hamming weight) after generating all possible combinations.
+  * `randomize_start` (Boolean). If set, randomly generates the underlying mask which is XORer with the HW coutner on each next() call. False by default, thus the mask is zeros. The `randomize_start` enables generate different sequences with fixed hamming distance from the origin block. 
 
 ### Sources with a statistical distribution
 * `bernoulli_distribution` biased stream, that generates a binary vector, where "0" has probability given by argument `p`.
