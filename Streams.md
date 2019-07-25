@@ -41,9 +41,9 @@ Specific streams are dedicated to cryptographical primitives as block ciphers, s
   * `randomize_start` (Boolean). If set, randomly generates the underlying mask which is XORer with the HW coutner on each next() call. False by default, thus the mask is zeros. The `randomize_start` enables generate different sequences with fixed hamming distance from the origin block. 
   * `initial_state` (array of integers). If set, specifies initial counter state. Has length of the Hamming weight, specifies indices of the enabled bits.
     * Helps with generating various different sequences with low hamming weight. User can control the starting offset and thus partition the combination space precisely.
-    * It forms strictly increasing sequence, with minimum index 0 and maximum index (8 * osize - 1).
-    * Initial state for HW4 is [0, 1, 2, 3].
-    * Example: the HW4 on osize=2 goes from state [0, 13, 14, 15] to [1, 2, 3, 4]
+    * It forms strictly increasing sequence, with minimum index 0 and maximum index `(size * 8 - 1)`.
+    * Initial state for HW4 is `[0, 1, 2, 3]`.
+    * Example: the HW4 on `size=2` goes from state `[0, 13, 14, 15]` to `[1, 2, 3, 4]`
 
 ### Sources with a statistical distribution
 * `bernoulli_distribution` biased stream, that generates a binary vector, where "0" has probability given by argument `p`.
