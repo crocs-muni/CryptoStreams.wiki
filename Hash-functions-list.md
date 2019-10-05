@@ -53,7 +53,7 @@ Hash function | Hash size (bytes) | Default rounds | Detailed rounds | Note | Re
 `Fugue` | 1-x (?) | 5 |?? ( **5**,6,8,13) | complicated initialization, not sure of supported hash lengths, code unclear | [webpage](http://domino.research.ibm.com/comm/research_projects.nsf/pages/fugue.index.html)
 `Khichidi` | 28, 32, 48, 64 | n/a | n/a | | -
 `Lane` | 28, 32, 48, 64 | 9 | (6+3,8+4) | confusing, some num rounds not used in code, limited rounds settings is commented | -
-`LUX` |  | | | no-compile | -
+`LUX` |  | 16 | | no-compile | -
 `MCSSHA3` | 28, 32, 48, 64 | n/a | n/a | | [webpage](http://registercsp.nets.co.kr/hash_competition.htm)
 `MeshHash` | 1-4095 | 32 | (32) | number of rounds is internally multiplied by 8, limiting number of rounds probably does nothing | -
 `NaSHA` | 28, 32, 48, 64 | n/a | n/a | | [webpage](http://inf.ugd.edu.mk/images/stories/file/Mileva/nasha_hf.html)
