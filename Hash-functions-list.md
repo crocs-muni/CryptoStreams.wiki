@@ -66,7 +66,7 @@ Hash function | Hash size (bytes) | Default rounds | Detailed rounds | Note | Re
 `SpectralHash` | 16-64 (divisible by 4) | n/a | n/a | | -
 `StreamHash` | 28, 32, 48, 64 | n/a | n/a | | -
 `SWIFFTX` | | | | no-compile | -
-`TIB3` | | | | no-compile | -
+`TIB3` | 48, 64 | | | | -
 `Vortex` | 28, 32, 48, 64 | 15 | 0-15 (15) | no-compile | [webpage](http://math.haifa.ac.il/~vortex/)
 `WaMM` | 24-256 (divisible by 5) | 2 | 0-x (2) | complicated round handling, may not support arbitraty number of rounds | -
 `Waterfall` | 1-64 (divisible by 5) | 20 | 0-x (4+16) | steps done by macros, complicated, number of rounds apply to operation in Final with fixed input (may or may not be interesting) | -
