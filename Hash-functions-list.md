@@ -19,18 +19,28 @@ Hash function | Hash size (bytes) | Default rounds | Detailed rounds | Note | Re
 `Abacus` | 1-x (?) | 280 | 1-280 (135) | numRounds only changes dataLength in final() operation | -
 `ARIRANG` | 28, 32, 48, 64 | 4 | 0-4 (4) | | [webpage](http://cist.korea.ac.kr/~arirang)
 `Aurora` | 28, 32, 48, 64 | 17 | 0-16 (17) | one final round is always added, rounds are executed always 2 together | [webpage](http://www.sony.net/Products/cryptography/aurora/?j-short=aurora)
+`Blender` | any divsible by 2 | 32 | 0-x (32) | working only with 64 hash size (byte) | -
+`BMW`| 28, 32, 48, 64 | 16 | 0-16 (16) | name: Blue Midnight Wish | [webpage](http://www.q2s.ntnu.no/sha3_nist_competition/start)
+`Boole` | 1-64 | 16 | 0-x (16) | Limiting rounds influences only some register copying (probably not interesting) | -
 `Cheetah` | 28, 32, 48, 64 | 16 | l<=32 ? 0-15 (16) : 0-11 (12) | one final round is always added | [webpage](http://www.cryptolux.org/Cheetah)
+`CHI` | 28, 32, 48, 64 | 20 | 0-x (l<37.5 ? 20 : 40) | works for 48 and 64 hash size (byte) | [webpage](http://www.qualcomm.com.au/CHI.html)
 `CubeHash` | 8-512, divisible by 8 | 8 | 0-x (8) | | [webpage](http://cubehash.cr.yp.to/)
 `DCH` | 28, 32, 48, 64 | 4 | 0-x (4) |  | -
 `DynamicSHA` | 28, 32, 48, 64 | 16 | 0-16 (16) | (1) | -
 `DynamicSHA2` | 28, 32, 48, 64 | 17 | 1-17 (17) | (1) | -
 `ECHO` | 1-x | 8 | 1-x l<=32 ? (8) : (10) | | [webpage](http://crypto.rd.francetelecom.com/echo/)
+`ESSENCE` | 16-64 | 32 | 8-x (32) | numRounds must be divisible by 8 | -
 `Hamsi` | 28, 32, 48, 64 | 3 | 0-x (l<=32 3 : 6) | final has extra 6/12 rounds, when limitted rounds then extra numRounds | [webpage](http://homes.esat.kuleuven.be/~okucuk/hamsi/index.html)
 `Lesamnta`| 28, 32, 48, 64 | 32 | 0-32 (32) | | [webpage](http://www.hitachi.com/rd/yrl/crypto/lesamnta/)
 `Luffa` | 28, 32, 48, 64 | 8 | 0-8 (8) | | [webpage](http://www.hitachi.com/rd/yrl/crypto/luffa/)
 `MD6` | 1-64 | 104 | 0-104 (104) | if number of rounds is >104, then 40+(hashLength/4) rounds are used | [webpage](http://groups.csail.mit.edu/cis/md6/)
+`MCSSHA3` | 28, 32, 48, 64 | n/a | n/a | | [webpage](http://registercsp.nets.co.kr/hash_competition.htm)
+`Sarmal` |28, 32, 48, 64 | 16 | l<=32 ? 0-16 (16) : 0-20 (20)  | | -
+`Shabal` | 24, 28, 32, 48, 64 | n/a | n/a | | [webpage](http://www.shabal.com/)
+`SHAvite3` | 28, 32, 48, 64 | 12 | l<=32 ? 0-11 (12) : 0-14 (14) | | [webpage](http://www.cs.technion.ac.il/~orrd/SHAvite-3/)
 `SIMD` | 1-64 | 4 | 0-4 (4) | | [webpage](http://www.di.ens.fr/~leurent/simd.html)
 `Tangle` | 28, 32, 48, 64, 96, 128 | 80 | 0-x (72, 80, 96, 112, 128, 144) | default number of rounds depends on hahsLength | -
+`TIB3` | 48, 64 | 16 | 16 | | -
 `Twister` | 4-64 (divisible by 4) | 9 | l<=32 ? 0-9 (9) : 0-10 (10) | (2) | -
 
  * (1) DynamicSHA and DynamicSHA2 implementations have memory defects, but without any effect on test vectors. `Invalid write of size 1 DSHA_sha3.cpp:156` and `Invalid write of size 1 DSHA2_sha3.cpp:156`
@@ -40,33 +50,23 @@ Hash function | Hash size (bytes) | Default rounds | Detailed rounds | Note | Re
 
 Hash function | Hash size (bytes) | Default rounds | Detailed rounds | Note | References
 ----|----|----|----|----|----
-`Blender` | any divsible by 2 | 32 | 0-x (32) | working only with 64 hash size (byte) | -
-`BMW`| 28, 32, 48, 64 | 16 | 0-16 (16) | name: Blue Midnight Wish | [webpage](http://www.q2s.ntnu.no/sha3_nist_competition/start)
-`Boole` | 1-64 | 16 | 0-x (16) | Limiting rounds influences only some register copying (probably not interesting) | -
-`CHI` | 28, 32, 48, 64 | 20 | 0-x (l<37.5 ? 20 : 40) | works for 48 and 64 hash size (byte) | [webpage](http://www.qualcomm.com.au/CHI.html)
 `CRUNCH` | 28, 32, 48, 64 | 224 | 0-x (224) | rounds less than 34 may do nothing (Why? Ondrej writes so.) | -
 `ECOH` | | | | no-compile | -
 `EDON` | 28, 32, 48, 64 | n/a | n/a | | -
 `EnRUPT` | | | | no-compile | -
-`ESSENCE` | 16-64 | 32 | 8-x (32) | numRounds must be divisible by 8 | -
 `FSB` | | | | no-code | -
 `Fugue` | 1-x (?) | 5 |?? ( **5**,6,8,13) | complicated initialization, not sure of supported hash lengths, code unclear | [webpage](http://domino.research.ibm.com/comm/research_projects.nsf/pages/fugue.index.html)
 `Khichidi` | 28, 32, 48, 64 | n/a | n/a | | -
 `Lane` | 28, 32, 48, 64 | 9 | (6+3,8+4) | confusing, some num rounds not used in code, limited rounds settings is commented | -
 `LUX` |  | 16 | | no-compile | -
-`MCSSHA3` | 28, 32, 48, 64 | n/a | n/a | | [webpage](http://registercsp.nets.co.kr/hash_competition.htm)
 `MeshHash` | 1-4095 | 32 | (32) | number of rounds is internally multiplied by 8, limiting number of rounds probably does nothing | -
 `NaSHA` | 28, 32, 48, 64 | n/a | n/a | | [webpage](http://inf.ugd.edu.mk/images/stories/file/Mileva/nasha_hf.html)
 `SANDstorm` | | | | no-compile | -
-`Sarmal` |28, 32, 48, 64 | 16 | l<=32 ? 0-16 (16) : 0-20 (20)  | | -
 `Sgail` | | | | no-code | [webpage](http://www.allicient.co.uk/sgail/)
-`Shabal` | 24, 28, 32, 48, 64 | n/a | n/a | | [webpage](http://www.shabal.com/)
 `Shamata` | 28, 32, 48, 64 | n/a | n/a | | [webpage](http://www.uekae.tubitak.gov.tr/home.do?ot=1&sid=601&pid=547)
-`SHAvite3` | 28, 32, 48, 64 | 12 | l<=32 ? 0-11 (12) : 0-14 (14) | | [webpage](http://www.cs.technion.ac.il/~orrd/SHAvite-3/)
 `SpectralHash` | 16-64 (divisible by 4) | n/a | n/a | | -
 `StreamHash` | 28, 32, 48, 64 | n/a | n/a | | -
 `SWIFFTX` | | | | no-compile | -
-`TIB3` | 48, 64 | 16 | 16 | | -
 `Vortex` | 28, 32, 48, 64 | 15 | 0-15 (15) | no-compile | [webpage](http://math.haifa.ac.il/~vortex/)
 `WaMM` | 24-256 (divisible by 5) | 2 | 0-x (2) | complicated round handling, may not support arbitraty number of rounds | -
 `Waterfall` | 1-64 (divisible by 5) | 20 | 0-x (4+16) | steps done by macros, complicated, number of rounds apply to operation in Final with fixed input (may or may not be interesting) | -
