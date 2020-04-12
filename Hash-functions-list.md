@@ -4,7 +4,7 @@ Table containing some useful information about the SHA-3 candidate functions alo
 
 Hash function | Hash size (bytes) | Default rounds | Detailed rounds | Note | References
 ----|----|----|----|----|----
-`Blake` | 28, 32, 48, 64 | 14 | 0-x (l<48 ? 14 : 16)| numRounds not limited | [webpage](http://131002.net/blake/)
+`BLAKE` | 28, 32, 48, 64 | 14 | 0-x (l<48 ? 14 : 16)| numRounds not limited | [webpage](http://131002.net/blake/)
 `Grostl` | 1-64 | 10 | l<=32 ? 0-10 (10) : 2-x (14) | in higher variant rounds are executed in pairs | [webpage](http://www.groestl.info/)
 `JH` | 28, 32, 48, 64 | 42 | 0-x (42) | | [webpage](http://www3.ntu.edu.sg/home/wuhj/research/jh/)
 `Keccak` | 28, 32, 48, 64 | 24 | 0-24 | may support arbitrary output length, set hash-size 0 | [webpage](http://keccak.noekeon.org/)
@@ -18,7 +18,7 @@ Hash function | Hash size (bytes) | Default rounds | Detailed rounds | Note | Re
 ----|----|----|----|----|----
 `Abacus` | 1-x (?) | 280 | 1-280 (135) | numRounds only changes dataLength in final() operation | -
 `ARIRANG` | 28, 32, 48, 64 | 4 | 0-4 (4) | | [webpage](http://cist.korea.ac.kr/~arirang)
-`Aurora` | 28, 32, 48, 64 | 17 | 0-16 (17) | one final round is always added, rounds are executed always 2 together | [webpage](http://www.sony.net/Products/cryptography/aurora/?j-short=aurora)
+`AURORA` | 28, 32, 48, 64 | 17 | 0-16 (17) | one final round is always added, rounds are executed always 2 together | [webpage](http://www.sony.net/Products/cryptography/aurora/?j-short=aurora)
 `Blender` | any divsible by 2 | 32 | 0-x (32) | working only with 64 hash size (byte) | -
 `BMW`| 28, 32, 48, 64 | 16 | 0-16 (16) | name: Blue Midnight Wish | [webpage](http://www.q2s.ntnu.no/sha3_nist_competition/start)
 `Boole` | 1-64 | 16 | 0-x (16) | Limiting rounds influences only some register copying (probably not interesting) | -
