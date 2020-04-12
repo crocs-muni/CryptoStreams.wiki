@@ -28,5 +28,25 @@ Cipher name (used in `algorithm`) | Default rounds (1) | Detailed rounds | Block
 `CAST` | 12 | 12 or 16 | 8 | 5-16 | note | link
 `IDEA` | 8 | 8.5 | 8 | 16 | note | link
 `SEED` | 16 | 16 | 16 | 16 | note | link
+||
+`CHASKEY` | 16 | 16 | 16 | 16 |  | 
+`FANTOMAS` | 12 | 12 | 16 | 16 |  | 
+`HIGHT` | 32 | 32 | 8 | 16 |  | 
+`LBLOCK` | 32 | 32 | 8 | 10 |  | 
+`LEA` | 24 | 24 | 16 | 16 |  | 
+`LED` | 48 | 48 | 8 | 10 |  | 
+`PICCOLO` | 25 | 25 | 8 | 10 |  | 
+`PRIDE` | 20 | 20 | 8 | 16 |  | 
+`PRINCE` | 12 | 12 | 8 | 16 |  | 
+`RC5-20` | 20 | 20 | 8 | 16 |  | 
+`RECTANGLE-K80` | 25 | 25 | 8 | 10 |  | 
+`RECTANGLE-K128` | 25 | 25 | 8 | 16 |  | 
+`ROAD-RUNNER-K80` | 10 | 10 | 8 | 10 |  | 
+`ROAD-RUNNER-K128` | 12 | 12 | 8 | 16 |  | 
+`ROBIN` | 16 | 16 | 16 | 16 |  | 
+`ROBIN-STAR` | 16 | 16 | 16 | 16 |  | 
+`SPARX-B64` | 8 | 8 | 8 | 16 |  | 
+`SPARX-B128` | 8 | 8 | 16 | 16 |  | 
+`TWINE` | 35 | 35 | 8 | 10 |  | 
 
 * (1) As the default number of rounds we denote the number of rounds for 128-bit block and 128-bit key version of the function.
