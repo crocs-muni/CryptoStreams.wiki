@@ -6,7 +6,7 @@ There were two profiles of eSTREAM competition - hardware aimed functions and so
 
 Cipher | Default rounds | Detailed rounds | Note | References
 ----|----|----|----|----
-`HC-128` | no | no (note 1) | | [portfolio](http://www.ecrypt.eu.org/stream/hcpf.html)
+`HC-128` | - | - (note 1) | | [portfolio](http://www.ecrypt.eu.org/stream/hcpf.html)
 `Rabbit` | 4 | 0-4(4) (note 2) | | [portfolio](http://www.ecrypt.eu.org/stream/rabbitpf.html)
 `Salsa20` | 20 | 0-20(20) (note 3) | | [portfolio](http://www.ecrypt.eu.org/stream/salsa20pf.html)
 `SOSEMANUK` | 25 | 0-25 (25) (note 4) | | [portfolio](http://www.ecrypt.eu.org/stream/sosemanukpf.html)
