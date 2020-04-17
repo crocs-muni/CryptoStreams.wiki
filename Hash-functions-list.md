@@ -34,9 +34,9 @@ Hash function | Hash size (bytes) | Default rounds | Detailed rounds | Note | Re
 `Lesamnta`| 28, 32, 48, 64 | 32 | 0-32 (32) | | [webpage](http://www.hitachi.com/rd/yrl/crypto/lesamnta/)
 `Luffa` | 28, 32, 48, 64 | 8 | 0-8 (8) | | [webpage](http://www.hitachi.com/rd/yrl/crypto/luffa/)
 `MD6` | 1-64 | 104 | 0-104 (104) | if number of rounds is >104, then 40+(hashLength/4) rounds are used | [webpage](http://groups.csail.mit.edu/cis/md6/)
-`MCSSHA3` | 28, 32, 48, 64 | n/a | n/a | | [webpage](http://registercsp.nets.co.kr/hash_competition.htm)
+`MCSSHA3` | 28, 32, 48, 64 | 1 | n/a | | [webpage](http://registercsp.nets.co.kr/hash_competition.htm)
 `Sarmal` |28, 32, 48, 64 | 16 | l<=32 ? 0-16 (16) : 0-20 (20)  | | -
-`Shabal` | 24, 28, 32, 48, 64 | n/a | n/a | | [webpage](http://www.shabal.com/)
+`Shabal` | 24, 28, 32, 48, 64 | 1 | n/a | | [webpage](http://www.shabal.com/)
 `SHAvite3` | 28, 32, 48, 64 | 12 | l<=32 ? 0-11 (12) : 0-14 (14) | | [webpage](http://www.cs.technion.ac.il/~orrd/SHAvite-3/)
 `SIMD` | 1-64 | 4 | 0-4 (4) | | [webpage](http://www.di.ens.fr/~leurent/simd.html)
 `Tangle` | 28, 32, 48, 64, 96, 128 | 80 | 0-x (72, 80, 96, 112, 128, 144) | default number of rounds depends on hahsLength | -
