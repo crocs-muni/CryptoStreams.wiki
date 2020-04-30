@@ -45,8 +45,8 @@ Cipher name (used in `algorithm`) | Default rounds (1) | Detailed rounds | Block
 `ROAD-RUNNER-K128` | 12 | 12 | 8 | 16 |  | 
 `ROBIN` | 16 | 16 | 16 | 16 |  | 
 `ROBIN-STAR` | 16 | 16 | 16 | 16 |  | 
-`SPARX-B64` | 8 | 8 | 8 | 16 |  | 
-`SPARX-B128` | 8 | 8 | 16 | 16 |  | 
+`SPARX-B64` | 24 | 8 | 8 | 16 |  | 
+`SPARX-B128` | 32 | 8 | 16 | 16 |  | 
 `TWINE` | 35 | 35 | 8 | 10 |  | 
 
 * (1) As the default number of rounds we denote the number of rounds for 128-bit block and 128-bit key version of the function.
