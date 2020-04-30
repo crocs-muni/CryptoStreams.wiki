@@ -19,7 +19,7 @@ Cipher name (used in `algorithm`) | Default rounds (1) | Detailed rounds | Block
 ||
 `KASUMI` | 8 | 8 | 8 | 16 |  | [implementation](https://github.com/randombit/botan/tree/release-2/src/lib/block/kasumi), [test vectors](https://www.cosic.esat.kuleuven.be/nessie/testvectors/)
 `KUZNYECHIK` | 10 | 10 | 16 | 32 |  | [implementation](https://github.com/dzruyk/kuznyechik\_cipherx), [test vectors](https://tools.ietf.org/html/rfc7801\#section-5.5)
-`MISTY1` | 4 | 4*n | 8 | 16 |  | [implementation](https://github.com/randombit/botan/tree/release-2/src/lib/block/misty1), [test vectors](https://www.cosic.esat.kuleuven.be/nessie/testvectors/)
+`MISTY1` | 8 | 4*n | 8 | 16 |  | [implementation](https://github.com/randombit/botan/tree/release-2/src/lib/block/misty1), [test vectors](https://www.cosic.esat.kuleuven.be/nessie/testvectors/)
 `NOEKEON` | 16 | 16 | 16 | 16 |  | [implementation](https://github.com/randombit/botan/tree/release-2/src/lib/block/noekeon), [test vectors](https://www.cosic.esat.kuleuven.be/nessie/testvectors/)
 `SHACAL2` | 80 | 80 | 32 | 16-64 |  | [implementation](https://github.com/randombit/botan/tree/release-2/src/lib/block/shacal2), [test vectors](https://www.cosic.esat.kuleuven.be/nessie/testvectors/)
 `XTEA` | 32 | 32 | 8 | 16 |  | [implementation](https://github.com/randombit/botan/tree/release-2/src/lib/block/xtea), [test vectors](https://github.com/randombit/botan/blob/master/src/tests/data/block/xtea.vec)
